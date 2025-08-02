@@ -1,10 +1,9 @@
 'use client';
 import { useState, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
-import { ChevronDown, Volume2, VolumeX } from 'lucide-react';
+import { ChevronDown } from 'lucide-react';
 
 export default function Hero() {
-  const [isMuted, setIsMuted] = useState(true);
   const [viewerCount, setViewerCount] = useState(487);
 
   useEffect(() => {
@@ -36,9 +35,9 @@ export default function Hero() {
         <div className="mt-2 sm:mt-4 relative max-w-sm mx-auto">
           <div className="aspect-[9/16] rounded-lg overflow-hidden shadow-2xl mx-auto border-4 border-gray-800">
             <iframe
-              src="https://www.youtube.com/embed/rRqNoQ8dOwI?autoplay=1&mute=1&loop=1&playlist=rRqNoQ8dOwI&controls=0&showinfo=0&autohide=1"
+              src="https://www.youtube.com/embed/rRqNoQ8dOwI?loop=1&playlist=rRqNoQ8dOwI&controls=1"
               className="w-full h-full object-cover"
-              allow="autoplay; encrypted-media;"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               title="YouTube video player"
               frameBorder="0"
               allowFullScreen
