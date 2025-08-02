@@ -5,27 +5,27 @@ import Image from 'next/image';
 const bonusItems = [
   {
     image: 'https://placehold.co/600x400.png',
-    hint: 'chocolate truffles',
+    hint: 'truffles jar',
     title: '🍬 Docinhos que Derretem na Boca',
-    description: 'Receitas fáceis para potinhos ou festas, com alto potencial de venda.',
+    description: 'Receita campeã de vendas no potinho',
   },
   {
     image: 'https://placehold.co/600x400.png',
-    hint: 'ice cream dessert',
-    title: '🍧 Sobremesas Geladas pra Vender Muito',
-    description: 'Receitas refrescantes e práticas para lucrar nos dias quentes.',
+    hint: 'iced cake',
+    title: 'Bolos Gelados que Vendem Sozinhos',
+    description: 'Simples de fazer, vendem o dia todo',
   },
   {
     image: 'https://placehold.co/600x400.png',
-    hint: 'diabetic friendly sweets',
-    title: '💙 Doces Especiais para Diabéticos',
-    description: 'Receitas sem açúcar, com ingredientes de baixo índice glicêmico.',
+    hint: 'brigadeiro gourmet',
+    title: 'Brigadeirão Gourmet',
+    description: 'Receita rápida e com alta margem de lucro',
   },
   {
     image: 'https://placehold.co/600x400.png',
-    hint: 'recipe book',
-    title: '🥄 Mini E-book: Recheios Saudáveis',
-    description: 'Recheios fit com ingredientes acessíveis para bolos e tortas.',
+    hint: 'pricing table',
+    title: 'Tabela de Precificação',
+    description: 'Descubra exatamente quanto cobrar pra lucrar de verdade',
   },
 ];
 
@@ -49,7 +49,7 @@ export default function Bonus() {
                 alt={item.title}
                 width={600}
                 height={400}
-                className="w-full h-48 object-cover"
+                className="w-full h-auto object-cover"
                 data-ai-hint={item.hint}
               />
               <CardContent className="p-6 text-center">
