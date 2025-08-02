@@ -4,7 +4,7 @@ import { Toaster } from "@/components/ui/toaster";
 import ScarcityBanner from '@/components/landing/scarcity-banner';
 
 export const metadata: Metadata = {
-  title: 'EasyFill Recipe Book',
+  title: 'Receitas Práticas',
   description: 'Aprenda a fazer recheios incríveis sem usar o fogão!',
 };
 

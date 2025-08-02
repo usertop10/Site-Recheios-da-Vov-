@@ -8,7 +8,7 @@ export default function Header() {
       <div className="container flex h-14 max-w-screen-2xl items-center justify-between">
         <Link href="/" className="flex items-center gap-2 font-bold">
           <BookHeart className="h-6 w-6 text-primary" />
-          <span className="hidden sm:inline">Recheios Sem Fogão</span>
+          <span className="hidden sm:inline">Receitas Práticas</span>
         </Link>
       </div>
     </header>

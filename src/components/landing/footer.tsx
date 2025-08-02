@@ -8,10 +8,10 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
             <BookHeart className="h-5 w-5 text-primary" />
-            <span className="font-bold text-base">Recheios Sem Fogão</span>
+            <span className="font-bold text-base">Receitas Práticas</span>
           </div>
           <p className="text-sm text-muted-foreground">
-            &copy; 2024 Recheios Sem Fogão. Todos os direitos reservados.
+            &copy; 2024 Receitas Práticas. Todos os direitos reservados.
           </p>
           <nav className="flex gap-4" aria-label="Footer navigation">
             <Link href="#" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Aviso Legal</Link>
