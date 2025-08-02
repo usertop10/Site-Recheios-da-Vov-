@@ -7,25 +7,25 @@ const learnItems = [
     image: 'https://placehold.co/600x400.png',
     hint: 'healthy meal',
     title: '🍽️ Receitas Rápidas e Saudáveis',
-    description: 'Prontas em até 20 minutos, com poucos ingredientes. Exemplos: Estrogonofe fit, escondidinho low carb, arroz de couve-flor.',
+    description: 'Pratos deliciosos e saudáveis prontos em até 20 minutos.',
   },
   {
     image: 'https://placehold.co/600x400.png',
     hint: 'airfryer food',
     title: '🍟 Airfryer Sem Segredos',
-    description: 'Dicas e receitas práticas pra você dominar a Airfryer. Exemplos: Coxinha fit, pão de queijo sem queijo, batata rústica crocante.',
+    description: 'Domine sua Airfryer com dicas e receitas práticas para o dia a dia.',
   },
   {
     image: 'https://placehold.co/600x400.png',
     hint: 'gluten-free bread',
     title: '🌾 Receitas Sem Glúten e Sem Lactose',
-    description: 'Ideais pra quem tem restrições alimentares ou busca uma rotina mais leve. Exemplos: Bolo de banana funcional, pãozinho de batata doce, panqueca de aveia.',
+    description: 'Opções leves para quem tem restrições alimentares.',
   },
   {
     image: 'https://placehold.co/600x400.png',
     hint: 'fit cake',
     title: '🍰 Recheios e Bolos Fit Sem Fogão',
-    description: 'Versões saudáveis, criativas e sem necessidade de forno ou fogão — perfeitas pra quem quer praticidade ou vender com facilidade. Exemplos: Recheio de mousse proteica, bolo de aveia gelado, tortinha de limão no pote.',
+    description: 'Versões saudáveis e criativas sem forno ou fogão, perfeitas para vender.',
   },
 ];
 
