@@ -6,6 +6,7 @@ import Hero from '@/components/landing/hero';
 import Learn from '@/components/landing/learn';
 import Motives from '@/components/landing/motives';
 import Testimonials from '@/components/landing/testimonials';
+import VideoTestimonial from '@/components/landing/video-testimonial';
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
       <main className="flex-grow">
         <Hero />
         <Benefits />
+        <VideoTestimonial />
         <Motives />
         <Learn />
         <Testimonials />
