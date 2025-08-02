@@ -4,7 +4,7 @@ import Image from 'next/image';
 
 const learnItems = [
   {
-    image: 'https://i.imgur.com/gJ53s8x.jpeg',
+    image: 'https://i.imgur.com/C6YvAcP.jpeg',
     hint: 'cake with filling',
     title: 'Recheios Estruturados',
     description: 'Ninho com Nutella, Dois Amores, Abacaxi, Maracujá e mais.',
