@@ -7,7 +7,7 @@ export default function ImageTestimonials() {
       <div className="container">
         <SectionTitle
           title="O QUE AS NOSSAS ALUNAS ESTÃO FALANDO SOBRE OS RECHEIOS SECRETOS:"
-          className="text-2xl tracking-tight sm:text-3xl"
+          className="text-2xl tracking-tight sm:text-3xl font-semibold"
         />
         <div className="mt-8 flex justify-center">
           <Image
