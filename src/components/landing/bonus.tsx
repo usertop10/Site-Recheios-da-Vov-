@@ -31,16 +31,16 @@ const bonusItems = [
 
 export default function Bonus() {
   return (
-    <section id="bonus" className="py-12 sm:py-20 lg:py-24 bg-[#B62BFF]">
+    <section id="bonus" className="py-12 sm:py-20 lg:py-24 bg-primary/10">
       <div className="container">
         <div className="text-center max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold tracking-tight text-white uppercase sm:text-4xl" style={{ fontFamily: 'Poppins, sans-serif' }}>
+          <h2 className="text-3xl font-bold tracking-tight uppercase sm:text-4xl" style={{ fontFamily: 'Poppins, sans-serif' }}>
             Além de tudo isso, você vai ganhar +4 bônus exclusivos:
           </h2>
         </div>
         <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {bonusItems.map((item, index) => (
-            <Card key={index} className="overflow-hidden shadow-lg bg-[#A02AFF] border-none text-white transform transition-transform duration-300 hover:scale-105 relative">
+            <Card key={index} className="overflow-hidden shadow-lg bg-card border-none transform transition-transform duration-300 hover:scale-105 relative">
               <div className="absolute top-2 left-2 bg-[#36D25B] text-white text-xs font-bold uppercase px-2 py-1 rounded">
                 Bônus Gratuito
               </div>
@@ -53,8 +53,8 @@ export default function Bonus() {
                 data-ai-hint={item.hint}
               />
               <CardContent className="p-6 text-center">
-                <CardTitle className="text-xl font-bold mb-2 text-[#FF3EC9]">{item.title}</CardTitle>
-                <p>{item.description}</p>
+                <CardTitle className="text-xl font-bold mb-2 text-accent">{item.title}</CardTitle>
+                <p className="text-muted-foreground">{item.description}</p>
               </CardContent>
             </Card>
           ))}
