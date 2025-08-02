@@ -25,7 +25,7 @@ const learnItems = [
     image: 'https://placehold.co/600x400.png',
     hint: 'cake no-bake',
     title: '🍰 Recheios e Bolos Sem Fogão',
-    description: 'Versões saudáveis e criativas sem forno ou fogão, perfeitas para vender.',
+    description: 'Versões criativas sem forno ou fogão, perfeitas para vender.',
   },
 ];
 
@@ -38,7 +38,7 @@ export default function Learn() {
             O que você vai <span className="text-accent">aprender</span>
           </h2>
         </div>
-        <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-8">
           {learnItems.map((item, index) => (
             <Card key={index} className="overflow-hidden shadow-lg transform transition-transform duration-300 hover:scale-105">
               <Image

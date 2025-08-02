@@ -32,7 +32,7 @@ export default function Testimonials() {
             title="Amado por Confeiteiros de Todo o Brasil"
             subtitle="Não acredite apenas na nossa palavra. Veja o que as pessoas que compraram o livro têm a dizer."
         />
-        <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-3">
+        <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {testimonials.map((testimonial, index) => (
             <Card key={index} className="flex flex-col">
               <CardContent className="pt-6 flex-grow">
