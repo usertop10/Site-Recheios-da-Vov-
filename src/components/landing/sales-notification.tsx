@@ -23,10 +23,10 @@ export default function SalesNotification() {
       }, 5000); // Fica visível por 5 segundos
     };
 
-    const interval = setInterval(showNotification, 12000); // Mostra uma notificação a cada 12 segundos
+    const interval = setInterval(showNotification, 20000); // Mostra uma notificação a cada 20 segundos
 
     // Mostra a primeira notificação após um pequeno atraso
-    const initialTimeout = setTimeout(showNotification, 5000);
+    const initialTimeout = setTimeout(showNotification, 7000);
 
     return () => {
       clearInterval(interval);
