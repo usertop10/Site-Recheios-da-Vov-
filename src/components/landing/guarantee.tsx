@@ -7,7 +7,7 @@ export default function Guarantee() {
       <div className="container mx-auto max-w-4xl">
         <div className="flex flex-wrap items-center justify-center gap-8 text-center sm:text-left">
           <Image
-            src="https://i.imgur.com/hjV0dRt.png"
+            src="https://i.imgur.com/c1hYp3F.png"
             alt="Selo de garantia 7 dias"
             width={140}
             height={140}
