@@ -1,4 +1,5 @@
 'use client';
+import { useState, useEffect, useRef } from 'react';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 import ScarcityBanner from '@/components/landing/scarcity-banner';
@@ -9,6 +10,28 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const headerRef = useRef<HTMLElement>(null);
+  const [headerHeight, setHeaderHeight] = useState(0);
+
+  useEffect(() => {
+    const adjustPadding = () => {
+      if (headerRef.current) {
+        setHeaderHeight(headerRef.current.offsetHeight);
+      }
+    };
+
+    // Adjust on mount
+    adjustPadding();
+
+    // Adjust on window resize
+    window.addEventListener('resize', adjustPadding);
+
+    // Cleanup listener on component unmount
+    return () => {
+      window.removeEventListener('resize', adjustPadding);
+    };
+  }, []);
+
   return (
     <html lang="pt-BR">
       <head>
@@ -16,11 +39,11 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
       </head>
-      <body className="font-body antialiased pt-16">
-        <header className="fixed top-0 z-50 w-full">
+      <body className="font-body antialiased">
+        <header ref={headerRef} className="fixed top-0 z-50 w-full">
             <ScarcityBanner />
         </header>
-        <div className="pt-0">
+        <div style={{ paddingTop: `${headerHeight}px` }}>
             {children}
         </div>
         <SalesNotification />
