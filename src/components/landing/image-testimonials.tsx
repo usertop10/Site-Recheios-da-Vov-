@@ -3,22 +3,22 @@ import SectionTitle from './section-title';
 
 const testimonials = [
   {
-    src: "https://i.imgur.com/a/nPZjZk7.jpeg",
+    src: "https://imgur.com/a/I2CQesc.jpeg",
     alt: "Depoimento de aluna 1",
     hint: "testimonial screenshot"
   },
   {
-    src: "https://i.imgur.com/a/nPZjZk7.jpeg",
+    src: "https://imgur.com/a/I2CQesc.jpeg",
     alt: "Depoimento de aluna 2",
     hint: "testimonial screenshot"
   },
   {
-    src: "https://i.imgur.com/a/nPZjZk7.jpeg",
+    src: "https://imgur.com/a/I2CQesc.jpeg",
     alt: "Depoimento de aluna 3",
     hint: "testimonial screenshot"
   },
   {
-    src: "https://i.imgur.com/a/nPZjZk7.jpeg",
+    src: "https://imgur.com/a/I2CQesc.jpeg",
     alt: "Depoimento de aluna 4",
     hint: "testimonial screenshot"
   }
