@@ -1,3 +1,21 @@
+import Benefits from '@/components/landing/benefits';
+import CTA from '@/components/landing/cta';
+import Footer from '@/components/landing/footer';
+import Header from '@/components/landing/header';
+import Hero from '@/components/landing/hero';
+import Testimonials from '@/components/landing/testimonials';
+
 export default function Home() {
-  return <></>;
+  return (
+    <div className="flex min-h-screen flex-col bg-background">
+      <Header />
+      <main className="flex-grow">
+        <Hero />
+        <Benefits />
+        <Testimonials />
+        <CTA />
+      </main>
+      <Footer />
+    </div>
+  );
 }
