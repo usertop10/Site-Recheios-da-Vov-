@@ -11,11 +11,11 @@ export default function ImageTestimonials() {
         />
         <div className="mt-8 flex justify-center">
           <Image
-            src="https://i.imgur.com/7g2HmN5.png"
+            src="https://storage.googleapis.com/aif-stg-prompt-gallery/prod/d547f872-45e0-47e1-88f2-3024c08e5f22.png"
             alt="Depoimentos reais de alunas sobre o curso Recheios Secretos"
             width={850}
             height={1200}
-            className="rounded-lg shadow-lg w-full max-w-sm h-auto"
+            className="rounded-lg shadow-lg w-full max-w-2xl h-auto"
             data-ai-hint="testimonials collage"
           />
         </div>
