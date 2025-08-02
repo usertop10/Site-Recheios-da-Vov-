@@ -4,25 +4,25 @@ import Image from 'next/image';
 
 const learnItems = [
   {
-    image: '/images/recheios.jpeg',
+    image: 'https://i.imgur.com/gJ53s8x.jpeg',
     hint: 'cake with filling',
     title: 'Recheios Estruturados',
     description: 'Ninho com Nutella, Dois Amores, Abacaxi, Maracujá e mais.',
   },
   {
-    image: '/images/massas.jpeg',
+    image: 'https://i.imgur.com/S6r52vj.jpeg',
     hint: 'chocolate cake',
     title: 'Massas Perfeitas',
     description: 'Chocolate, Red Velvet, Baunilha, Cenoura, etc.',
   },
   {
-    image: '/images/bolos.jpeg',
+    image: 'https://i.imgur.com/uSfeGyp.jpeg',
     hint: 'decorated cake',
     title: 'Bolos Decorados Completos',
     description: 'Montagem, estrutura e finalização.',
   },
   {
-    image: '/images/coberturas.jpeg',
+    image: 'https://i.imgur.com/a51YAt5.jpeg',
     hint: 'chocolate icing',
     title: 'Coberturas Perfeitas',
     description: 'Chantininho, Ganache, Buttercream, Glacê Real.',
