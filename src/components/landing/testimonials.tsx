@@ -1,3 +1,4 @@
+'use client';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Star } from 'lucide-react';
@@ -6,19 +7,22 @@ import SectionTitle from './section-title';
 const testimonials = [
   {
     name: 'Patrícia M. | São Paulo - SP',
-    avatar: 'PM',
+    avatar: 'https://i.imgur.com/KTp8R9W.png',
+    avatarFallback: 'PM',
     text: "Eu juro que achava que não ia conseguir, nunca tinha feito nada na cozinha, mas depois da primeira semana já vendi meus primeiros docinhos! Tô muito feliz e animada, obrigada por tudo mesmo!",
     rating: 5,
   },
   {
     name: 'Jéssica Oliveira | Feira de Santana - BA',
-    avatar: 'JO',
-    text: "Gente, que curso maravilhoso! Super explicadinho, fácil de acompanhar, e o suporte foi incrível. Já fiz meu primeiro lucro e agora tô fazendo mais de mil reais todo mês com meus doces 🥹❤️ nunca imaginei! Tô muito grata.",
+    avatar: 'https://i.imgur.com/EwNxnx4.png',
+    avatarFallback: 'JO',
+    text: "Gente, que curso maravilhoso! Super explicadinho, fácil de acompanhar, e o suporte foi incrível. Tenho 64 anos e mesmo assim consegui fazer as receitas. Já fiz meu primeiro lucro e agora tô fazendo mais de mil reais todo mês com meus doces 🥹❤️ nunca imaginei! Tô muito grata.",
     rating: 5,
   },
   {
     name: 'Camila Dias | Curitiba - PR',
-    avatar: 'CD',
+    avatar: 'https://i.imgur.com/xDC9yGT.png',
+    avatarFallback: 'CD',
     text: "Confesso que fiquei com medo de cair em golpe, mas foi a melhor coisa que fiz! Já tô com encomenda pro mês todo e as clientes amaram os doces 😍 valeu cada centavo!",
     rating: 5,
   }
@@ -45,8 +49,8 @@ export default function Testimonials() {
               </CardContent>
               <CardHeader className="flex-row items-center gap-4 pt-2">
                 <Avatar>
-                  <AvatarImage src={`https://placehold.co/40x40.png?text=${testimonial.avatar}`} alt={testimonial.name} />
-                  <AvatarFallback>{testimonial.avatar}</AvatarFallback>
+                  <AvatarImage src={testimonial.avatar} alt={testimonial.name} />
+                  <AvatarFallback>{testimonial.avatarFallback}</AvatarFallback>
                 </Avatar>
                 <div>
                   <CardTitle className="text-base font-medium">{testimonial.name}</CardTitle>
