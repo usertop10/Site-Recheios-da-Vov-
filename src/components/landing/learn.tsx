@@ -10,19 +10,19 @@ const learnItems = [
     description: 'Ninho com Nutella, Dois Amores, Abacaxi, Maracujá e mais.',
   },
   {
-    image: 'https://i.imgur.com/S6r52vj.jpeg',
+    image: 'https://i.imgur.com/NEshX25.jpeg',
     hint: 'chocolate cake',
     title: 'Massas Perfeitas',
     description: 'Chocolate, Red Velvet, Baunilha, Cenoura, etc.',
   },
   {
-    image: 'https://i.imgur.com/uSfeGyp.jpeg',
+    image: 'https://i.imgur.com/R38cD3g.jpeg',
     hint: 'decorated cake',
     title: 'Bolos Decorados Completos',
     description: 'Montagem, estrutura e finalização.',
   },
   {
-    image: 'https://i.imgur.com/a51YAt5.jpeg',
+    image: 'https://i.imgur.com/w7NXoOR.jpeg',
     hint: 'chocolate icing',
     title: 'Coberturas Perfeitas',
     description: 'Chantininho, Ganache, Buttercream, Glacê Real.',
