@@ -4,25 +4,25 @@ import Image from 'next/image';
 
 const learnItems = [
   {
-    image: 'https://storage.googleapis.com/gen-studio-dev/images/dd1c6f93-455b-4375-9c59-1e353e6b777a.jpeg',
+    image: 'https://i.imgur.com/gJ9y1An.jpeg',
     hint: 'cake with filling',
     title: 'Recheios Estruturados',
     description: 'Ninho com Nutella, Dois Amores, Abacaxi, Maracujá e mais.',
   },
   {
-    image: 'https://storage.googleapis.com/gen-studio-dev/images/f33a8cb1-8b27-4638-958b-030e46a782a6.jpeg',
+    image: 'https://i.imgur.com/CGBY2Qh.jpeg',
     hint: 'chocolate cake',
     title: 'Massas Perfeitas',
     description: 'Chocolate, Red Velvet, Baunilha, Cenoura, etc.',
   },
   {
-    image: 'https://storage.googleapis.com/gen-studio-dev/images/220b33b9-1d22-4217-a060-91a109e338c0.jpeg',
+    image: 'https://i.imgur.com/2s4A015.jpeg',
     hint: 'decorated cake',
     title: 'Bolos Decorados Completos',
     description: 'Montagem, estrutura e finalização.',
   },
   {
-    image: 'https://storage.googleapis.com/gen-studio-dev/images/8053c7a6-697b-4813-aaa7-0051e03108c4.jpeg',
+    image: 'https://i.imgur.com/dLL5pM3.jpeg',
     hint: 'chocolate icing',
     title: 'Coberturas Perfeitas',
     description: 'Chantininho, Ganache, Buttercream, Glacê Real.',
@@ -35,7 +35,7 @@ export default function Learn() {
       <div className="container">
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl" style={{ fontFamily: 'Poppins, sans-serif' }}>
-            O que você vai <span className="text-accent">aprender</span>
+            O QUE VOCÊ VAI APRENDER
           </h2>
         </div>
         <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
