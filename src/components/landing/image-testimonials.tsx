@@ -8,11 +8,11 @@ export default function ImageTestimonials() {
         <SectionTitle title="O QUE AS NOSSAS ALUNAS ESTÃO FALANDO SOBRE OS RECHEIOS SECRETOS:" />
         <div className="mt-8 flex justify-center">
           <Image
-            src="https://placehold.co/850x1200.png"
+            src="https://storage.googleapis.com/aif-stg-prompt-gallery/prod/1b24d9f6-13a4-4347-862d-a2f3922e3f42.png"
             alt="Depoimentos reais de alunas sobre o curso Recheios Secretos"
             width={850}
             height={1200}
-            className="rounded-lg shadow-lg w-full max-w-2xl h-auto"
+            className="rounded-lg shadow-lg w-full max-w-sm h-auto"
             data-ai-hint="testimonials collage"
           />
         </div>
