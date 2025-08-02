@@ -1,4 +1,5 @@
 import Benefits from '@/components/landing/benefits';
+import Bonus from '@/components/landing/bonus';
 import CTA from '@/components/landing/cta';
 import Footer from '@/components/landing/footer';
 import Header from '@/components/landing/header';
@@ -18,6 +19,7 @@ export default function Home() {
         <Motives />
         <Learn />
         <VideoTestimonial />
+        <Bonus />
         <Testimonials />
         <CTA />
       </main>
