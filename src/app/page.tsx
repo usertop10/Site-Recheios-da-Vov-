@@ -9,6 +9,7 @@ import Learn from '@/components/landing/learn';
 import Motives from '@/components/landing/motives';
 import Testimonials from '@/components/landing/testimonials';
 import VideoTestimonial from '@/components/landing/video-testimonial';
+import BeforeAfter from '@/components/landing/before-after';
 
 export default function Home() {
   return (
@@ -19,6 +20,7 @@ export default function Home() {
         <Benefits />
         <Motives />
         <Learn />
+        <BeforeAfter />
         <VideoTestimonial />
         <ImageTestimonials />
         <Bonus />
