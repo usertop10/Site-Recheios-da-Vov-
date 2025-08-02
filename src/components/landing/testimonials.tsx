@@ -14,14 +14,14 @@ const testimonials = [
   },
   {
     name: 'Jéssica Oliveira | Feira de Santana - BA',
-    avatar: 'https://i.imgur.com/EwNxnx4.png',
+    avatar: 'https://i.imgur.com/xDC9yGT.png',
     avatarFallback: 'JO',
     text: "Gente, que curso maravilhoso! Super explicadinho, fácil de acompanhar, e o suporte foi incrível. Tenho 64 anos e mesmo assim consegui fazer as receitas. Já fiz meu primeiro lucro e agora tô fazendo mais de mil reais todo mês com meus doces 🥹❤️ nunca imaginei! Tô muito grata.",
     rating: 5,
   },
   {
     name: 'Camila Dias | Curitiba - PR',
-    avatar: 'https://i.imgur.com/xDC9yGT.png',
+    avatar: 'https://i.imgur.com/EwNxnx4.png',
     avatarFallback: 'CD',
     text: "Confesso que fiquei com medo de cair em golpe, mas foi a melhor coisa que fiz! Já tô com encomenda pro mês todo e as clientes amaram os doces 😍 valeu cada centavo!",
     rating: 5,
