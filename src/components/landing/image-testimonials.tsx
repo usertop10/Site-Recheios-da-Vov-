@@ -23,7 +23,7 @@ export default function ImageTestimonials() {
             alt={testimonials[0].alt}
             width={300}
             height={533}
-            className="rounded-lg shadow-lg w-full max-w-xs h-auto"
+            className="rounded-lg shadow-lg w-full max-w-sm h-auto"
             data-ai-hint={testimonials[0].hint}
           />
         </div>
