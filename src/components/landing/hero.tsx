@@ -35,24 +35,15 @@ export default function Hero() {
 
         <div className="mt-2 sm:mt-4 relative max-w-sm mx-auto">
           <div className="aspect-[9/16] rounded-lg overflow-hidden shadow-2xl mx-auto border-4 border-gray-800">
-            <video
-              src="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+            <iframe
+              src="https://www.youtube.com/embed/rRqNoQ8dOwI?autoplay=1&mute=1&loop=1&playlist=rRqNoQ8dOwI&controls=0&showinfo=0&autohide=1"
               className="w-full h-full object-cover"
-              autoPlay
-              loop
-              muted={isMuted}
-              playsInline
-            />
+              allow="autoplay; encrypted-media;"
+              title="YouTube video player"
+              frameBorder="0"
+              allowFullScreen
+            ></iframe>
           </div>
-           <Button
-            size="icon"
-            variant="secondary"
-            className="absolute bottom-4 right-4 rounded-full"
-            onClick={() => setIsMuted((prev) => !prev)}
-          >
-            {isMuted ? <VolumeX /> : <Volume2 />}
-            <span className="sr-only">Toggle Sound</span>
-          </Button>
         </div>
         
         <div className="mt-6 text-center">
