@@ -22,7 +22,7 @@ export default function Benefits() {
           {benefits.map((benefit, index) => (
             <div key={index} className="flex items-start gap-3">
               <span className="text-2xl">✅</span>
-              <p className="text-base text-muted-foreground">{benefit}</p>
+              <p className="text-lg text-muted-foreground">{benefit}</p>
             </div>
           ))}
         </div>
