@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Benefits from '@/components/landing/benefits';
 import Bonus from '@/components/landing/bonus';
 import Footer from '@/components/landing/footer';
@@ -12,6 +13,11 @@ import BeforeAfter from '@/components/landing/before-after';
 import Guarantee from '@/components/landing/guarantee';
 import FinalCTA from '@/components/landing/final-cta';
 import FAQ from '@/components/landing/faq';
+
+export const metadata: Metadata = {
+  title: 'Receitas Práticas',
+  description: 'Aprenda a fazer recheios incríveis sem usar o fogão!',
+};
 
 export default function Home() {
   return (
