@@ -9,9 +9,9 @@ export default function Guarantee() {
           <Image
             src="https://imgur.com/GR1JbM0.png"
             alt="Selo de garantia 7 dias"
-            width={140}
-            height={140}
-            className="h-auto w-36"
+            width={180}
+            height={180}
+            className="h-auto w-48"
             data-ai-hint="guarantee seal"
           />
           <div className="flex-1 min-w-[280px]">
