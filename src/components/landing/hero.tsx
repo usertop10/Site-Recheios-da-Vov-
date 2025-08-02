@@ -1,7 +1,7 @@
 'use client';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
-import { Volume2, VolumeX } from 'lucide-react';
+import { ChevronDown, Volume2, VolumeX } from 'lucide-react';
 
 export default function Hero() {
   const [isMuted, setIsMuted] = useState(true);
@@ -9,8 +9,8 @@ export default function Hero() {
   return (
     <section className="py-12 sm:py-16 lg:py-20">
       <div className="container text-center">
-        <h1 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
-          Transforme Receitas Práticas em até <span style={{ color: '#00C851' }}>R$3.735 por mês</span> — mesmo que você não tenha experiência ou nunca tenha cozinhado!
+        <h1 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl leading-tight">
+          Transforme <span style={{ color: '#FF007F' }}>Receitas Práticas</span> em até <span style={{ color: '#00C851' }}>R$3.735 por mês</span> — mesmo que você não tenha experiência ou nunca tenha cozinhado!
         </h1>
         <p className="mt-4 max-w-3xl mx-auto text-base sm:text-lg text-muted-foreground">
           Receitas simples e lucrativas que qualquer pessoa consegue fazer — ideal para vender pelo WhatsApp!
@@ -18,8 +18,11 @@ export default function Hero() {
         <p className="mt-4 max-w-2xl mx-auto text-base sm:text-lg font-bold text-muted-foreground uppercase">
           ASSISTA O VÍDEO ABAIXO COMPLETO E DESCUBRA COMO!
         </p>
+        <div className="flex justify-center mt-2">
+            <ChevronDown className="h-8 w-8 text-accent animate-bounce" />
+        </div>
 
-        <div className="mt-8 sm:mt-10 relative max-w-sm mx-auto">
+        <div className="mt-2 sm:mt-4 relative max-w-sm mx-auto">
           <div className="aspect-[9/16] rounded-lg overflow-hidden shadow-2xl mx-auto border-4 border-gray-800">
             <video
               src="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
