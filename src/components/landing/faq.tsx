@@ -50,7 +50,11 @@ export default function FAQ() {
     <section className="py-12 sm:py-20 lg:py-24">
         <div className="container max-w-4xl">
             <SectionTitle
-                title="Tem dúvidas? A gente responde!"
+                title={
+                  <span className="bg-primary/80 px-8 py-2 rounded-md">
+                    Tem dúvidas? A gente responde!
+                  </span>
+                }
                 subtitle="Veja as perguntas mais frequentes de nossas alunas"
                 className="text-3xl font-bold text-center mb-2"
                 containerClassName="mb-10"
