@@ -9,7 +9,7 @@ export default function Hero() {
   return (
     <section className="py-12 sm:py-16 lg:py-20">
       <div className="container text-center">
-        <h1 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl leading-tight">
+        <h1 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl leading-tight max-w-4xl mx-auto">
           Transforme <span style={{ color: '#FF007F' }}>Receitas Práticas</span> em até <span style={{ color: '#00C851' }}>R$3.735 por mês</span> — mesmo que você não tenha experiência ou nunca tenha cozinhado!
         </h1>
         <p className="mt-4 max-w-3xl mx-auto text-base sm:text-lg text-muted-foreground">
