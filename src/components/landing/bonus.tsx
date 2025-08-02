@@ -35,7 +35,7 @@ export default function Bonus() {
       <div className="container">
         <div className="text-center max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold tracking-tight uppercase sm:text-4xl text-white" style={{ fontFamily: 'Poppins, sans-serif' }}>
-            <span className="bg-black/20 px-4 py-2 rounded-md">🎁 BÔNUS EXCLUSIVOS e gratuitos que recebe ao fazer a compra:</span>
+            <span className="bg-black/20 px-4 py-2 rounded-md inline-block">🎁 BÔNUS EXCLUSIVOS e gratuitos que recebe ao fazer a compra:</span>
           </h2>
         </div>
         <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 max-w-sm mx-auto sm:max-w-none">
