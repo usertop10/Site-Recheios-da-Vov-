@@ -3,7 +3,7 @@ import SectionTitle from './section-title';
 
 export default function ImageTestimonials() {
   return (
-    <section className="py-12 sm:py-20 lg:py-24 bg-primary/20">
+    <section className="py-8 sm:py-12 lg:py-16 bg-primary/20">
       <div className="container">
         <SectionTitle title="O QUE AS NOSSAS ALUNAS ESTÃO FALANDO SOBRE OS RECHEIOS SECRETOS:" />
         <div className="mt-8 flex justify-center">
