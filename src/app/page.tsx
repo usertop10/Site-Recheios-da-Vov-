@@ -3,6 +3,8 @@ import CTA from '@/components/landing/cta';
 import Footer from '@/components/landing/footer';
 import Header from '@/components/landing/header';
 import Hero from '@/components/landing/hero';
+import Learn from '@/components/landing/learn';
+import Motives from '@/components/landing/motives';
 import Testimonials from '@/components/landing/testimonials';
 
 export default function Home() {
@@ -12,6 +14,8 @@ export default function Home() {
       <main className="flex-grow">
         <Hero />
         <Benefits />
+        <Motives />
+        <Learn />
         <Testimonials />
         <CTA />
       </main>
