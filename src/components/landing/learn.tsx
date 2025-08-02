@@ -5,27 +5,27 @@ import Image from 'next/image';
 const learnItems = [
   {
     image: 'https://placehold.co/600x400.png',
-    hint: 'chocolate nutella',
-    title: 'Recheios Estruturados',
-    description: 'Ninho com Nutella, Dois Amores, Abacaxi, Maracujá e mais.',
+    hint: 'healthy meal',
+    title: '🍽️ Receitas Rápidas e Saudáveis',
+    description: 'Prontas em até 20 minutos, com poucos ingredientes. Exemplos: Estrogonofe fit, escondidinho low carb, arroz de couve-flor.',
   },
   {
     image: 'https://placehold.co/600x400.png',
-    hint: 'cake batter',
-    title: 'Massas Perfeitas',
-    description: 'Chocolate, Red Velvet, Baunilha, Cenoura, etc.',
+    hint: 'airfryer food',
+    title: '🍟 Airfryer Sem Segredos',
+    description: 'Dicas e receitas práticas pra você dominar a Airfryer. Exemplos: Coxinha fit, pão de queijo sem queijo, batata rústica crocante.',
   },
   {
     image: 'https://placehold.co/600x400.png',
-    hint: 'decorated cake',
-    title: 'Bolos Decorados Completos',
-    description: 'Montagem, estrutura e finalização.',
+    hint: 'gluten-free bread',
+    title: '🌾 Receitas Sem Glúten e Sem Lactose',
+    description: 'Ideais pra quem tem restrições alimentares ou busca uma rotina mais leve. Exemplos: Bolo de banana funcional, pãozinho de batata doce, panqueca de aveia.',
   },
   {
     image: 'https://placehold.co/600x400.png',
-    hint: 'cake frosting',
-    title: 'Coberturas Perfeitas',
-    description: 'Chantininho, Ganache, Buttercream, Glacê Real.',
+    hint: 'fit cake',
+    title: '🍰 Recheios e Bolos Fit Sem Fogão',
+    description: 'Versões saudáveis, criativas e sem necessidade de forno ou fogão — perfeitas pra quem quer praticidade ou vender com facilidade. Exemplos: Recheio de mousse proteica, bolo de aveia gelado, tortinha de limão no pote.',
   },
 ];
 

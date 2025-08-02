@@ -6,26 +6,26 @@ const bonusItems = [
   {
     image: 'https://placehold.co/600x400.png',
     hint: 'chocolate truffles',
-    title: 'Docinhos que Derretem na Boca',
-    description: 'Receita campeã de vendas no potinho',
-  },
-  {
-    image: 'https://placehold.co/600x400.png',
-    hint: 'gourmet brigadeiro',
-    title: 'Brigadeiros Gourmet Lucrativos',
-    description: 'Aprenda a fazer e vender os doces mais famosos',
-  },
-  {
-    image: 'https://placehold.co/600x400.png',
-    hint: 'easter eggs',
-    title: 'Páscoa Sem Crise',
-    description: 'Ovos de colher e outras delícias para lucrar alto',
+    title: '🍬 Docinhos que Derretem na Boca',
+    description: 'Receitas perfeitas para montar no potinho ou servir em festas. Fáceis de fazer e com altíssimo potencial de venda. Inclui: Brigadeiro de leite em pó, beijinho low carb, creme de ninho com morango sem fogão.',
   },
   {
     image: 'https://placehold.co/600x400.png',
     hint: 'ice cream dessert',
-    title: 'Sobremesas Geladas',
-    description: 'Venda muito no calor com receitas práticas',
+    title: '🍧 Sobremesas Geladas pra Vender Muito no Calor',
+    description: 'Receitas práticas e refrescantes, ideais pra quem quer lucrar nos dias quentes com doces que encantam. Inclui: Pavê no copinho, mousse de frutas gelado, geladinho gourmet saudável.',
+  },
+  {
+    image: 'https://placehold.co/600x400.png',
+    hint: 'diabetic friendly sweets',
+    title: '💙 Doces Especiais para Diabéticos',
+    description: 'Receitas sem açúcar refinado, feitas com ingredientes de baixo índice glicêmico, pensadas para quem precisa ou prefere controlar o açúcar. Inclui: Pudim low carb, brigadeiro funcional, mousse de maracujá sem açúcar. Extras: Guia com dicas de adoçantes naturais e seguros.',
+  },
+  {
+    image: 'https://placehold.co/600x400.png',
+    hint: 'recipe book',
+    title: '🥄 Mini E-book: 10 Recheios Saudáveis e Lucrativos',
+    description: 'Recheios fit com ingredientes acessíveis, perfeitos pra montar bolos de pote, tortinhas ou doces em camadas. Inclui: Creme de whey com cacau, mousse de banana proteico, recheio de coco low carb. Bônus: Tabela de custo x lucro estimado.',
   },
 ];
 
@@ -35,7 +35,7 @@ export default function Bonus() {
       <div className="container">
         <div className="text-center max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold tracking-tight uppercase sm:text-4xl" style={{ fontFamily: 'Poppins, sans-serif' }}>
-            Além de tudo isso, você vai ganhar +4 bônus exclusivos:
+            🎁 BÔNUS EXCLUSIVOS — Pra você aprender, aplicar e lucrar com receitas práticas e irresistíveis
           </h2>
         </div>
         <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
