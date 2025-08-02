@@ -1,15 +1,26 @@
 'use client';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
 import { ChevronDown, Volume2, VolumeX } from 'lucide-react';
 
 export default function Hero() {
   const [isMuted, setIsMuted] = useState(true);
+  const [viewerCount, setViewerCount] = useState(487);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      const change = Math.floor(Math.random() * 21) - 10; // -10 to +10
+      setViewerCount(prev => Math.max(200, prev + change));
+    }, 2500); // Update every 2.5 seconds
+
+    return () => clearInterval(interval);
+  }, []);
+
 
   return (
     <section className="py-12 sm:py-16 lg:py-20">
       <div className="container text-center">
-        <h1 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl leading-tight max-w-4xl mx-auto" style={{ fontFamily: 'Poppins, sans-serif' }}>
+        <h1 className="font-headline text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl leading-tight max-w-4xl mx-auto" style={{ fontFamily: "'Lilita One', cursive" }}>
           Transforme <span style={{ color: '#FF007F' }}>Receitas Práticas</span> em até <span style={{ color: '#00C851' }}>R$3.735 por mês</span> — mesmo que você não tenha experiência ou nunca tenha cozinhado!
         </h1>
         <p className="mt-4 max-w-3xl mx-auto text-base sm:text-lg text-muted-foreground">
@@ -43,8 +54,12 @@ export default function Hero() {
             <span className="sr-only">Toggle Sound</span>
           </Button>
         </div>
+        
+        <div className="mt-6 text-center">
+          <p className="font-semibold animate-pulse">{viewerCount} pessoas estão assistindo agora!</p>
+        </div>
 
-        <div className="mt-8">
+        <div className="mt-4">
           <a href="#checkout">
             <Button size="lg" className="bg-[#00C851] text-white hover:bg-[#00C851]/90 text-lg h-14 px-8 shadow-lg font-bold uppercase">
               SIM! QUERO COMEÇAR AGORA POR APENAS R$10
