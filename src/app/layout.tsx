@@ -4,6 +4,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 import ScarcityBanner from '@/components/landing/scarcity-banner';
 import SalesNotification from '@/components/landing/sales-notification';
+import WhatsAppButton from '@/components/landing/whatsapp-button';
 
 export default function RootLayout({
   children,
@@ -32,6 +33,7 @@ export default function RootLayout({
             {children}
         </div>
         <SalesNotification />
+        <WhatsAppButton />
         <Toaster />
       </body>
     </html>
