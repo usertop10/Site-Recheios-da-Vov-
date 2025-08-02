@@ -42,7 +42,7 @@ export default function BeforeAfter() {
               width={150}
               height={150}
               data-ai-hint="sad woman"
-              className="rounded-full my-6 aspect-square object-cover border-4 border-white shadow-lg"
+              className="rounded-full my-6 aspect-square object-cover border-4 border-primary shadow-lg"
             />
             <ul className="space-y-3 text-left">
               {beforePoints.map((point, index) => (
