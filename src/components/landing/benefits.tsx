@@ -1,5 +1,4 @@
 import { Button } from '@/components/ui/button';
-import { Check } from 'lucide-react';
 
 const benefits = [
   'Ganhos de até R$3.735/mês com receitas simples',
@@ -22,7 +21,7 @@ export default function Benefits() {
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4 max-w-3xl mx-auto">
           {benefits.map((benefit, index) => (
             <div key={index} className="flex items-start gap-3">
-              <Check className="h-6 w-6 text-green-500 flex-shrink-0 mt-1" />
+              <span className="text-2xl">✅</span>
               <p className="text-base text-muted-foreground">{benefit}</p>
             </div>
           ))}
