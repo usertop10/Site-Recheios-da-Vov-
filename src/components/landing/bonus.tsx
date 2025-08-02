@@ -12,7 +12,7 @@ const bonusItems = [
   {
     image: 'https://placehold.co/600x400.png',
     hint: 'ice cream dessert',
-    title: '🍧 Sobremesas Geladas pra Vender Muito no Calor',
+    title: '🍧 Sobremesas Geladas pra Vender Muito',
     description: 'Receitas refrescantes e práticas para lucrar nos dias quentes.',
   },
   {
@@ -24,7 +24,7 @@ const bonusItems = [
   {
     image: 'https://placehold.co/600x400.png',
     hint: 'recipe book',
-    title: '🥄 Mini E-book: 10 Recheios Saudáveis e Lucrativos',
+    title: '🥄 Mini E-book: Recheios Saudáveis',
     description: 'Recheios fit com ingredientes acessíveis para bolos e tortas.',
   },
 ];
@@ -35,7 +35,7 @@ export default function Bonus() {
       <div className="container">
         <div className="text-center max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold tracking-tight uppercase sm:text-4xl" style={{ fontFamily: 'Poppins, sans-serif' }}>
-            🎁 BÔNUS EXCLUSIVOS — Pra você aprender, aplicar e lucrar com receitas práticas e irresistíveis
+            🎁 Bônus gratuitos que você recebe na compra
           </h2>
         </div>
         <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">

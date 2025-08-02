@@ -20,8 +20,8 @@ export default function Home() {
         <Motives />
         <Learn />
         <VideoTestimonial />
-        <Bonus />
         <ImageTestimonials />
+        <Bonus />
         <Testimonials />
         <CTA />
       </main>
