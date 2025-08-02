@@ -28,7 +28,7 @@ export default function Testimonials() {
     <section id="testimonials" className="py-12 sm:py-20 lg:py-24">
       <div className="container">
         <div className="text-center max-w-2xl mx-auto">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl font-headline">Amado por Confeiteiros de Todo o Brasil</h2>
+          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl" style={{ fontFamily: 'Poppins, sans-serif' }}>Amado por Confeiteiros de Todo o Brasil</h2>
           <p className="mt-4 text-lg text-muted-foreground">
             Não acredite apenas na nossa palavra. Veja o que as pessoas que compraram o livro têm a dizer.
           </p>

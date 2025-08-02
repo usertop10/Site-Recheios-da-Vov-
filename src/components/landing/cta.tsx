@@ -8,7 +8,7 @@ export default function CTA() {
       <div className="container">
         <Card className="max-w-2xl mx-auto bg-card shadow-2xl">
           <CardHeader className="text-center p-6">
-            <CardTitle className="text-3xl font-bold font-headline">Garanta seu Acesso Imediato</CardTitle>
+            <CardTitle className="text-3xl font-bold" style={{ fontFamily: 'Poppins, sans-serif' }}>Garanta seu Acesso Imediato</CardTitle>
             <CardDescription className="text-lg mt-2">
               Comece a criar recheios incríveis sem fogão ainda hoje!
             </CardDescription>
