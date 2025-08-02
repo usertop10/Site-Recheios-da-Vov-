@@ -18,11 +18,11 @@ export default function Benefits() {
             O que você vai <span style={{ color: '#FF007F' }}>conquistar</span> com o Receitas Práticas
           </h2>
         </div>
-        <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4 max-w-3xl mx-auto">
+        <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6 max-w-3xl mx-auto">
           {benefits.map((benefit, index) => (
-            <div key={index} className="flex items-start gap-3">
-              <span className="text-2xl">✅</span>
-              <p className="text-lg text-muted-foreground">{benefit}</p>
+            <div key={index} className="flex items-start gap-4">
+              <span className="text-3xl">✅</span>
+              <p className="text-xl text-muted-foreground">{benefit}</p>
             </div>
           ))}
         </div>
