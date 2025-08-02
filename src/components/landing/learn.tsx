@@ -4,25 +4,25 @@ import Image from 'next/image';
 
 const learnItems = [
   {
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://storage.googleapis.com/gen-studio-dev/images/dd1c6f93-455b-4375-9c59-1e353e6b777a.jpeg',
     hint: 'cake with filling',
     title: 'Recheios Estruturados',
     description: 'Ninho com Nutella, Dois Amores, Abacaxi, Maracujá e mais.',
   },
   {
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://storage.googleapis.com/gen-studio-dev/images/f33a8cb1-8b27-4638-958b-030e46a782a6.jpeg',
     hint: 'chocolate cake',
     title: 'Massas Perfeitas',
     description: 'Chocolate, Red Velvet, Baunilha, Cenoura, etc.',
   },
   {
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://storage.googleapis.com/gen-studio-dev/images/220b33b9-1d22-4217-a060-91a109e338c0.jpeg',
     hint: 'decorated cake',
     title: 'Bolos Decorados Completos',
     description: 'Montagem, estrutura e finalização.',
   },
   {
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://storage.googleapis.com/gen-studio-dev/images/8053c7a6-697b-4813-aaa7-0051e03108c4.jpeg',
     hint: 'chocolate icing',
     title: 'Coberturas Perfeitas',
     description: 'Chantininho, Ganache, Buttercream, Glacê Real.',
