@@ -5,6 +5,7 @@ import { ptBR } from 'date-fns/locale';
 
 export default function ScarcityBanner() {
   const [timeLeft, setTimeLeft] = useState({ hours: 0, minutes: 5, seconds: 0 });
+  const [isTimeUp, setIsTimeUp] = useState(false);
   const [currentDate, setCurrentDate] = useState('');
 
   useEffect(() => {
@@ -22,8 +23,9 @@ export default function ScarcityBanner() {
         if (prevTime.hours > 0) {
           return { hours: prevTime.hours - 1, minutes: 59, seconds: 59 };
         }
-        // Para o timer em 00:00
+        // Para o timer e atualiza o estado
         clearInterval(timer);
+        setIsTimeUp(true);
         return { hours: 0, minutes: 0, seconds: 0 };
       });
     }, 1000);
@@ -36,7 +38,11 @@ export default function ScarcityBanner() {
   return (
     <div className="sticky top-0 z-50 w-full bg-accent text-accent-foreground text-center py-4 px-4">
       <p className="text-sm sm:text-base font-bold">
-        CUPOM DE DESCONTO APLICADO — VÁLIDO ATÉ HOJE {currentDate} 🔥 | OFERTA ACABA EM {timeLeft.hours > 0 && `${formatTime(timeLeft.hours)}:`}{formatTime(timeLeft.minutes)}:{formatTime(timeLeft.seconds)}
+        {isTimeUp ? (
+          'FINALIZE A COMPRA PARA GARANTIR O CUPOM'
+        ) : (
+          `CUPOM DE DESCONTO APLICADO — VÁLIDO ATÉ HOJE ${currentDate} 🔥 | OFERTA ACABA EM ${timeLeft.hours > 0 ? `${formatTime(timeLeft.hours)}:` : ''}${formatTime(timeLeft.minutes)}:${formatTime(timeLeft.seconds)}`
+        )}
       </p>
     </div>
   );
