@@ -15,7 +15,7 @@ export default function ImageTestimonials() {
             alt="Depoimentos reais de alunas sobre o curso Recheios Secretos"
             width={850}
             height={1200}
-            className="rounded-lg shadow-lg w-full max-w-xs h-auto"
+            className="rounded-lg shadow-lg w-full max-w-sm h-auto"
             data-ai-hint="testimonials collage"
           />
         </div>
