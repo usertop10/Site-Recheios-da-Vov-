@@ -12,25 +12,30 @@ export default function RootLayout({
 }>) {
   const headerRef = useRef<HTMLElement>(null);
   const [headerHeight, setHeaderHeight] = useState(0);
+  const [isMounted, setIsMounted] = useState(false);
 
   useEffect(() => {
+    setIsMounted(true);
+  }, []);
+  
+  useEffect(() => {
+    if (!isMounted) return;
+
     const adjustPadding = () => {
       if (headerRef.current) {
         setHeaderHeight(headerRef.current.offsetHeight);
       }
     };
 
-    // Adjust on mount
+    // Adjust on mount and resize
     adjustPadding();
-
-    // Adjust on window resize
     window.addEventListener('resize', adjustPadding);
 
-    // Cleanup listener on component unmount
+    // Cleanup listener
     return () => {
       window.removeEventListener('resize', adjustPadding);
     };
-  }, []);
+  }, [isMounted]);
 
   return (
     <html lang="pt-BR">
@@ -41,7 +46,7 @@ export default function RootLayout({
       </head>
       <body className="font-body antialiased">
         <header ref={headerRef} className="fixed top-0 z-50 w-full">
-            <ScarcityBanner />
+            {isMounted && <ScarcityBanner />}
         </header>
         <div style={{ paddingTop: `${headerHeight}px` }}>
             {children}
