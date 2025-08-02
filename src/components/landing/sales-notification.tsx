@@ -36,8 +36,8 @@ export default function SalesNotification() {
 
   return (
     <div
-      className={`fixed bottom-4 left-4 z-50 rounded-lg bg-card text-card-foreground shadow-lg p-4 flex items-center gap-3 transition-transform duration-500 ${
-        isVisible ? 'translate-x-0' : '-translate-x-full'
+      className={`fixed top-4 right-4 z-50 rounded-lg bg-card text-card-foreground shadow-lg p-4 flex items-center gap-3 transition-transform duration-500 ${
+        isVisible ? 'translate-x-0' : 'translate-x-[calc(100%+2rem)]'
       }`}
     >
       <CheckCircle className="h-6 w-6 text-green-500" />
