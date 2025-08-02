@@ -7,35 +7,35 @@ import SectionTitle from './section-title';
 const faqs = [
   {
     question: 'Eu nunca fiz doces. Consigo mesmo assim?',
-    answer: 'Sim! O curso é totalmente passo a passo, mesmo para iniciantes.',
+    answer: 'Sim! As receitas são passo a passo, com vídeo e instruções simples. Foram desenvolvidas especialmente para iniciantes. Você não precisa de experiência prévia - só seguir o que ensinamos!',
   },
   {
     question: 'Recebo algo físico?',
-    answer: 'Não. Todo o conteúdo é digital e entregue por e-mail.',
+    answer: 'Não. Tudo é 100% digital e entregue por e-mail e WhatsApp. Você terá acesso imediato após a confirmação do pagamento, podendo começar no mesmo dia!',
   },
   {
     question: 'Preciso de ingredientes caros?',
-    answer: 'Não! As receitas são pensadas para usar ingredientes acessíveis.',
+    answer: 'Não! As receitas usam ingredientes baratos e fáceis de achar em qualquer mercado. A ideia é que você tenha alta margem de lucro com baixo investimento inicial.',
   },
   {
     question: 'Em quanto tempo começo a vender?',
-    answer: 'Você pode começar em poucos dias, logo após estudar o conteúdo.',
+    answer: 'Muitas alunas começam em até 3 dias após acessar as receitas. O tempo depende apenas de você organizar os ingredientes e começar a produzir!',
   },
   {
     question: 'Tem garantia?',
-    answer: 'Sim! Você tem 7 dias de garantia para testar o conteúdo.',
+    answer: 'Sim! Oferecemos garantia incondicional de 7 dias. Se não gostar ou achar que não funciona para você, devolvemos 100% do seu dinheiro sem pergunta',
   },
   {
     question: 'Como vou receber o material?',
-    answer: 'Por e-mail, assim que o pagamento for confirmado.',
+    answer: 'Após a confirmação do pagamento, você receberá um e-mail com todos os acessos e também será adicionada em nosso grupo de WhatsApp com suporte exclusivo.',
   },
   {
     question: 'Funciona em qualquer cidade?',
-    answer: 'Sim! O curso é digital e pode ser feito de qualquer lugar.',
+    answer: 'Sim! As receitas funcionam em qualquer lugar do Brasil. Os ingredientes são comuns e as técnicas de venda pelo WhatsApp servem para qualquer região.',
   },
   {
     question: 'Preciso ter WhatsApp Business?',
-    answer: 'Não é obrigatório, mas recomendamos para organizar suas vendas.',
+    answer: 'Não é obrigatório, mas recomendamos. Você pode começar com o WhatsApp comum e depois migrar para o Business conforme seu negócio cresce.',
   },
 ];
 
@@ -72,12 +72,15 @@ export default function FAQ() {
                     <AnimatePresence>
                     {openIndex === index && (
                         <motion.div
-                        initial={{ opacity: 0, height: 0 }}
-                        animate={{ opacity: 1, height: 'auto' }}
-                        exit={{ opacity: 0, height: 0 }}
-                        className="px-6 pb-5 text-muted-foreground"
+                        initial={{ height: 0 }}
+                        animate={{ height: 'auto' }}
+                        exit={{ height: 0 }}
+                        transition={{ duration: 0.3 }}
+                        className="overflow-hidden"
                         >
-                        {faq.answer}
+                        <div className="px-6 pb-5 text-muted-foreground">
+                            {faq.answer}
+                        </div>
                         </motion.div>
                     )}
                     </AnimatePresence>
