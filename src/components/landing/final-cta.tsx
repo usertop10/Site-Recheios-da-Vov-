@@ -13,7 +13,7 @@ export default function FinalCTA() {
           Depois disso, o preço volta ao normal e você perde esta oportunidade única!
         </p>
 
-        <Card className="max-w-sm mx-auto mt-10 p-6 sm:p-8 shadow-xl">
+        <Card className="max-w-md mx-auto mt-10 p-6 sm:p-8 shadow-xl">
           <CardContent className="p-0">
             <p className="text-muted-foreground line-through">De R$97</p>
             <h3 className="text-4xl font-bold text-[#ff007a] my-2">
