@@ -10,11 +10,13 @@ export default function Hero() {
     <section className="py-12 sm:py-16 lg:py-20">
       <div className="container text-center">
         <h1 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
-          Descubra o <span style={{ color: '#FF007F' }}>SEGREDO</span> 💖 das confeiteiras que{' '}
-          <span style={{ color: '#00C851' }}>LUCRAM SEM FOGÃO</span> 💚
+          Transforme Receitas Práticas em até <span style={{ color: '#00C851' }}>R$3.735 por mês</span> — mesmo que você não tenha experiência ou nunca tenha cozinhado!
         </h1>
-        <p className="mt-6 max-w-2xl mx-auto text-lg text-muted-foreground">
-          Aprenda recheios incríveis sem usar fogão! Receba tudo no WhatsApp ou e-mail agora mesmo!
+        <p className="mt-4 max-w-3xl mx-auto text-base sm:text-lg text-muted-foreground">
+          Receitas simples e lucrativas que qualquer pessoa consegue fazer — ideal para vender pelo WhatsApp!
+        </p>
+        <p className="mt-4 max-w-2xl mx-auto text-base sm:text-lg font-bold text-muted-foreground uppercase">
+          ASSISTA O VÍDEO ABAIXO COMPLETO E DESCUBRA COMO!
         </p>
 
         <div className="mt-8 sm:mt-10 relative max-w-sm mx-auto">
@@ -41,8 +43,8 @@ export default function Hero() {
 
         <div className="mt-8">
           <a href="#checkout">
-            <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 text-lg h-14 px-8 animate-pulse">
-              QUERO RECEBER AGORA!
+            <Button size="lg" className="bg-[#00C851] text-white hover:bg-[#00C851]/90 text-lg h-14 px-8 shadow-lg font-bold uppercase">
+              SIM! QUERO COMEÇAR AGORA POR APENAS R$10
             </Button>
           </a>
         </div>
