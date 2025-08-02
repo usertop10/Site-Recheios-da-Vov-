@@ -5,27 +5,27 @@ import Image from 'next/image';
 const learnItems = [
   {
     image: 'https://placehold.co/600x400.png',
-    hint: 'healthy meal',
-    title: '🍽️ Receitas Rápidas e Saudáveis',
-    description: 'Pratos deliciosos e saudáveis prontos em até 20 minutos.',
+    hint: 'cake with filling',
+    title: 'Recheios Estruturados',
+    description: 'Ninho com Nutella, Dois Amores, Abacaxi, Maracujá e mais.',
   },
   {
     image: 'https://placehold.co/600x400.png',
-    hint: 'airfryer food',
-    title: '🍟 Airfryer Sem Segredos',
-    description: 'Domine sua Airfryer com dicas e receitas práticas para o dia a dia.',
+    hint: 'chocolate cake',
+    title: 'Massas Perfeitas',
+    description: 'Chocolate, Red Velvet, Baunilha, Cenoura, etc.',
   },
   {
     image: 'https://placehold.co/600x400.png',
-    hint: 'gluten-free bread',
-    title: '🌾 Receitas Sem Glúten e Sem Lactose',
-    description: 'Opções leves para quem tem restrições alimentares.',
+    hint: 'decorated cake',
+    title: 'Bolos Decorados Completos',
+    description: 'Montagem, estrutura e finalização.',
   },
   {
     image: 'https://placehold.co/600x400.png',
-    hint: 'cake no-bake',
-    title: '🍰 Recheios e Bolos Sem Fogão',
-    description: 'Versões criativas sem forno ou fogão, perfeitas para vender.',
+    hint: 'chocolate icing',
+    title: 'Coberturas Perfeitas',
+    description: 'Chantininho, Ganache, Buttercream, Glacê Real.',
   },
 ];
 
