@@ -12,6 +12,7 @@ import VideoTestimonial from '@/components/landing/video-testimonial';
 import BeforeAfter from '@/components/landing/before-after';
 import Guarantee from '@/components/landing/guarantee';
 import FinalCTA from '@/components/landing/final-cta';
+import FAQ from '@/components/landing/faq';
 
 export default function Home() {
   return (
@@ -30,6 +31,7 @@ export default function Home() {
         <Guarantee />
         <FinalCTA />
         <CTA />
+        <FAQ />
       </main>
       <Footer />
     </div>
