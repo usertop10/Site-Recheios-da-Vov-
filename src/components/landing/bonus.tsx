@@ -31,7 +31,7 @@ const bonusItems = [
 
 export default function Bonus() {
   return (
-    <section id="bonus" className="py-12 sm:py-20 lg:py-24 bg-primary/10">
+    <section id="bonus" className="py-12 sm:py-20 lg:py-24 bg-primary/20">
       <div className="container">
         <div className="text-center max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold tracking-tight uppercase sm:text-4xl" style={{ fontFamily: 'Poppins, sans-serif' }}>
