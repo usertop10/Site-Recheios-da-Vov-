@@ -46,7 +46,7 @@ export default function Learn() {
                 alt={item.title}
                 width={600}
                 height={400}
-                className="w-full h-48 object-cover"
+                className="w-full object-cover"
                 data-ai-hint={item.hint}
               />
               <CardContent className="p-6">
