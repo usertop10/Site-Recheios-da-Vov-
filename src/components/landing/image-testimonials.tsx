@@ -7,15 +7,15 @@ export default function ImageTestimonials() {
       <div className="container">
         <SectionTitle
           title="O QUE AS NOSSAS ALUNAS ESTÃO FALANDO SOBRE OS RECHEIOS SECRETOS:"
-          className="text-2xl tracking-tight sm:text-3xl font-semibold"
+          className="text-2xl tracking-tight sm:text-3xl font-bold"
         />
         <div className="mt-8 flex justify-center">
           <Image
-            src="https://storage.googleapis.com/aif-stg-prompt-gallery/prod/c3c9e6d1-419b-433a-8664-d4b998d361c4.png"
+            src="https://i.imgur.com/7g2HmN5.png"
             alt="Depoimentos reais de alunas sobre o curso Recheios Secretos"
             width={850}
             height={1200}
-            className="rounded-lg shadow-lg w-full max-w-xs h-auto"
+            className="rounded-lg shadow-lg w-full max-w-sm h-auto"
             data-ai-hint="testimonials collage"
           />
         </div>
