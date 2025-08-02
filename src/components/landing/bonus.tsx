@@ -31,14 +31,14 @@ const bonusItems = [
 
 export default function Bonus() {
   return (
-    <section id="bonus" className="py-12 sm:py-20 lg:py-24 bg-primary/30">
+    <section id="bonus" className="py-12 sm:py-20 lg:py-24 bg-gradient-to-r from-pink-500 to-purple-500">
       <div className="container">
         <div className="text-center max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold tracking-tight uppercase sm:text-4xl" style={{ fontFamily: 'Poppins, sans-serif' }}>
+          <h2 className="text-3xl font-bold tracking-tight uppercase sm:text-4xl text-white" style={{ fontFamily: 'Poppins, sans-serif' }}>
             🎁 BÔNUS EXCLUSIVOS e gratuitos que recebe ao fazer a compra:
           </h2>
         </div>
-        <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
+        <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {bonusItems.map((item, index) => (
             <Card key={index} className="overflow-hidden shadow-lg bg-card border-none transform transition-transform duration-300 hover:scale-105 relative">
               <div className="absolute top-2 left-2 bg-[#36D25B] text-white text-xs font-bold uppercase px-2 py-1 rounded">
