@@ -6,7 +6,7 @@ const bonusItems = [
   {
     image: 'https://placehold.co/600x400.png',
     hint: 'truffles jar',
-    title: '🍬 Docinhos que Derretem na Boca',
+    title: 'Docinhos que Derretem na Boca',
     description: 'Receita campeã de vendas no potinho',
   },
   {
