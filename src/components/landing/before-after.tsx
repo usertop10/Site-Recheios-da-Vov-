@@ -30,6 +30,7 @@ export default function BeforeAfter() {
             </span>
           }
           className="text-3xl tracking-tight sm:text-4xl font-bold"
+          containerClassName="max-w-3xl"
         />
 
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-0 overflow-hidden rounded-2xl shadow-2xl border">
