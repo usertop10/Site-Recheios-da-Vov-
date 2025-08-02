@@ -38,7 +38,7 @@ export default function Learn() {
             O QUE VOCÊ VAI APRENDER
           </h2>
         </div>
-        <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
+        <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 max-w-sm mx-auto sm:max-w-6xl">
           {learnItems.map((item, index) => (
             <Card key={index} className="overflow-hidden shadow-lg transform transition-transform duration-300 hover:scale-105">
               <Image
