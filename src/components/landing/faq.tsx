@@ -51,7 +51,7 @@ export default function FAQ() {
         <div className="container max-w-4xl">
             <SectionTitle
                 title={
-                  <span className="bg-primary/80 px-8 py-2 rounded-md">
+                  <span className="bg-primary/80 px-4 sm:px-8 py-2 rounded-md inline-block">
                     Tem dúvidas? A gente responde!
                   </span>
                 }
