@@ -16,7 +16,7 @@ export default function Benefits() {
       <div className="container">
         <div className="text-center max-w-2xl mx-auto">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl" style={{ fontFamily: 'Poppins, sans-serif' }}>
-            O que você vai <span style={{ color: '#FF69B4' }}>conquistar</span> com o Receitas Práticas
+            O que você vai <span style={{ color: '#FF007F' }}>conquistar</span> com o Receitas Práticas
           </h2>
         </div>
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4 max-w-3xl mx-auto">
