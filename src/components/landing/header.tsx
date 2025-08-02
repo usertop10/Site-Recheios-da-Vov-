@@ -10,11 +10,6 @@ export default function Header() {
           <BookHeart className="h-6 w-6 text-primary" />
           <span className="hidden sm:inline">Recheios Sem Fogão</span>
         </Link>
-        <a href="#checkout">
-          <Button className="bg-accent text-accent-foreground hover:bg-accent/90">
-            QUERO RECEBER AGORA!
-          </Button>
-        </a>
       </div>
     </header>
   );
