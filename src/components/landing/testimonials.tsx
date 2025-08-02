@@ -5,21 +5,21 @@ import SectionTitle from './section-title';
 
 const testimonials = [
   {
-    name: 'Jéssica M.',
-    avatar: 'JM',
-    text: "Este livro de receitas mudou o jogo! Os recheios são muito fáceis de fazer e absolutamente deliciosos. Minha família não se cansa do recheio de mousse de chocolate.",
+    name: 'Patrícia M. | São Paulo - SP',
+    avatar: 'PM',
+    text: "Eu juro que achava que não ia conseguir, nunca tinha feito nada na cozinha, mas depois da primeira semana já vendi meus primeiros docinhos! Tô muito feliz e animada, obrigada por tudo mesmo!",
     rating: 5,
   },
   {
-    name: 'David L.',
-    avatar: 'DL',
-    text: "Eu estava cético sobre 'sem fogão' no início, mas uau. A qualidade e o sabor são de primeira. As receitas são claras, econômicas e os resultados são consistentemente incríveis.",
+    name: 'Jéssica Oliveira | Feira de Santana - BA',
+    avatar: 'JO',
+    text: "Gente, que curso maravilhoso! Super explicadinho, fácil de acompanhar, e o suporte foi incrível. Já fiz meu primeiro lucro e agora tô fazendo mais de mil reais todo mês com meus doces 🥹❤️ nunca imaginei! Tô muito grata.",
     rating: 5,
   },
   {
-    name: 'Amanda S.',
-    avatar: 'AS',
-    text: "Comprei para economizar tempo e valeu a pena! A variedade de receitas é incrível. É minha nova arma secreta para festas e encontros. Altamente recomendado!",
+    name: 'Camila Dias | Curitiba - PR',
+    avatar: 'CD',
+    text: "Confesso que fiquei com medo de cair em golpe, mas foi a melhor coisa que fiz! Já tô com encomenda pro mês todo e as clientes amaram os doces 😍 valeu cada centavo!",
     rating: 5,
   }
 ];
@@ -29,7 +29,7 @@ export default function Testimonials() {
     <section id="testimonials" className="py-12 sm:py-20 lg:py-24">
       <div className="container">
         <SectionTitle
-            title="Amado por Confeiteiros de Todo o Brasil"
+            title="Amado por Confeiteiras de Todo o Brasil"
             subtitle="Não acredite apenas na nossa palavra. Veja o que as pessoas que compraram o livro têm a dizer."
         />
         <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
