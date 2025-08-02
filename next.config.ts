@@ -39,12 +39,6 @@ const nextConfig: NextConfig = {
         hostname: 's10.aconvert.com',
         port: '',
         pathname: '/**',
-      },
-      {
-        protocol: 'https',
-        hostname: 'i.ibb.co',
-        port: '',
-        pathname: '/**',
       }
     ],
   },
