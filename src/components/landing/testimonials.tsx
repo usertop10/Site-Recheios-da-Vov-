@@ -1,6 +1,7 @@
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Star } from 'lucide-react';
+import SectionTitle from './section-title';
 
 const testimonials = [
   {
@@ -27,12 +28,10 @@ export default function Testimonials() {
   return (
     <section id="testimonials" className="py-12 sm:py-20 lg:py-24">
       <div className="container">
-        <div className="text-center max-w-2xl mx-auto">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl" style={{ fontFamily: 'Poppins, sans-serif' }}>Amado por Confeiteiros de Todo o Brasil</h2>
-          <p className="mt-4 text-lg text-muted-foreground">
-            Não acredite apenas na nossa palavra. Veja o que as pessoas que compraram o livro têm a dizer.
-          </p>
-        </div>
+        <SectionTitle
+            title="Amado por Confeiteiros de Todo o Brasil"
+            subtitle="Não acredite apenas na nossa palavra. Veja o que as pessoas que compraram o livro têm a dizer."
+        />
         <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-3">
           {testimonials.map((testimonial, index) => (
             <Card key={index} className="flex flex-col">
