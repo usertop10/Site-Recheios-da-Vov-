@@ -1,5 +1,4 @@
 import { Card, CardContent } from '@/components/ui/card';
-import { CheckCircle, XCircle } from 'lucide-react';
 import Image from 'next/image';
 import SectionTitle from './section-title';
 
@@ -40,16 +39,16 @@ export default function BeforeAfter() {
             <Image
               src="https://placehold.co/400x400.png"
               alt="Mulher antes do curso"
-              width={200}
-              height={200}
+              width={150}
+              height={150}
               data-ai-hint="sad woman"
               className="rounded-full my-6 aspect-square object-cover border-4 border-white shadow-lg"
             />
             <ul className="space-y-3 text-left">
               {beforePoints.map((point, index) => (
                 <li key={index} className="flex items-center gap-3">
-                  <XCircle className="h-5 w-5 text-red-500 flex-shrink-0" />
-                  <span className="text-muted-foreground">{point}</span>
+                  <span className="text-2xl">❌</span>
+                  <span className="text-muted-foreground text-lg">{point}</span>
                 </li>
               ))}
             </ul>
@@ -61,16 +60,16 @@ export default function BeforeAfter() {
             <Image
               src="https://placehold.co/400x400.png"
               alt="Mulher depois do curso, feliz e com doces"
-              width={200}
-              height={200}
+              width={150}
+              height={150}
               data-ai-hint="happy baker"
               className="rounded-full my-6 aspect-square object-cover border-4 border-white shadow-lg"
             />
             <ul className="space-y-3 text-left">
               {afterPoints.map((point, index) => (
                 <li key={index} className="flex items-center gap-3">
-                  <CheckCircle className="h-5 w-5 text-green-600 flex-shrink-0" />
-                  <span className="text-green-900">{point}</span>
+                  <span className="text-2xl">✅</span>
+                  <span className="text-green-900 text-lg">{point}</span>
                 </li>
               ))}
             </ul>
