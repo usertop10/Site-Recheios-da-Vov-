@@ -3,8 +3,8 @@ import SectionTitle from './section-title';
 
 const testimonials = [
   {
-    src: "https://i.imgur.com/nPZjZk7.jpeg",
-    alt: "Depoimento de aluna 1",
+    src: "https://i.imgur.com/8J68yOj.jpeg",
+    alt: "Depoimento de aluna 2",
     hint: "testimonial screenshot"
   }
 ];
