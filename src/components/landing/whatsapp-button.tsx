@@ -1,33 +1,5 @@
 import Link from 'next/link';
-
-const WhatsAppIcon = () => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    viewBox="0 0 48 48"
-    className="h-8 w-8"
-    fill="currentColor"
-  >
-    <path
-      fill="#fff"
-      d="M38.1 33.3c-.4-.2-2.3-1.1-2.6-1.3-.4-.1-.6-.2-.9.2-.3.4-.9.9-1.1 1.1-.2.2-.4.2-.7 0-.3-.1-1.3-.5-2.5-1.5-1-.8-1.6-1.8-1.8-2.1-.2-.3 0-.4.1-.6.1-.1.2-.2.4-.4.1-.1.2-.2.3-.4.1-.1.2-.3.0-.5-.2-.2-.9-2.1-1.2-2.9-.3-.8-.6-.7-.9-.7h-.5c-.3 0-.6-.1-.9-.1-.3 0-.7.1-1.1.5-.3.4-1.2 1.2-1.2 2.9s.3 3.4 1.2 4.5c.9 1.1 2.4 3.7 5.8 5.1.8.3 1.5.5 2.2.6.7.1 1.4.1 2.1-.1s1.7-.7 2.2-1.4c.5-.7.5-1.3.5-1.4s0-.2 0-.4z"
-    ></path>
-    <path
-      fill="#fff"
-      d="M24 4A20 20 0 1 0 24 44 20 20 0 1 0 24 4zM16.4 35.3_ll-2.8 9.8-2.6c-1.8-2.8-2.8-6.1-2.8-9.7 0-9.2 7.5-16.7 16.7-16.7S40.7 14.8 40.7 24 33.2 40.7 24 40.7z"
-      opacity=".09"
-    ></path>
-    <path
-      fill="#fff"
-      d="M24 4A20 20 0 1 0 24 44 20 20 0 1 0 24 4zM16.4 35.3_ll-2.8 9.8-2.6c-1.8-2.8-2.8-6.1-2.8-9.7 0-9.2 7.5-16.7 16.7-16.7S40.7 14.8 40.7 24 33.2 40.7 24 40.7z"
-      opacity=".09"
-    ></path>
-    <path
-      fill="#fff"
-      d="M24.1 7.1c-9.3 0-16.9 7.6-16.9 16.9 0 3.2 1.1 6.3 2.8 8.9l-3 9.2 9.4-2.9c2.5 1.6 5.5 2.6 8.7 2.6 9.3 0 16.9-7.6 16.9-16.9C41 14.7 33.4 7.1 24.1 7.1zm0 30.7c-2.9 0-5.7-.9-8.1-2.4l-.6-.3-6 1.8 1.8-5.8-.4-.6c-1.7-2.6-2.7-5.7-2.7-8.9 0-7.7 6.3-14 14-14s14 6.3 14 14c0 7.7-6.3 14-14 14zm7.2-10.4c-.4-.2-2.3-1.1-2.7-1.3s-.6-.2-.9.2c-.3.4-1 1.2-1.2 1.4s-.4.3-.8.1c-1.4-.5-2.8-1.7-3.8-3-1-1.3-1.7-2.8-2-3.2s-.1-.6.1-.8c.2-.2.4-.5.6-.7s.4-.4.6-.7c.2-.2.3-.5 0-.7-.2-.2-1-2.4-1.4-3.3-.4-.8-.7-1-.9-1s-.6-.1-.9-.1h-.5c-.3 0-.7.1-1 .5s-1.3 1.3-1.3 3.1c0 1.8.8 3.6 1.8 4.8.4.5.8.9 1.2 1.3 1.5 1.5 3.2 2.9 5.1 3.9.7.3 1.3.5 2 .6.7.1 1.3.1 2-.1.8-.2 2-1 2.5-1.6.6-.7.9-1.3.9-1.9s0-.9-.2-1.1z"
-    ></path>
-  </svg>
-);
-
+import { MessageCircle } from 'lucide-react';
 
 export default function WhatsAppButton() {
   return (
@@ -35,10 +7,10 @@ export default function WhatsAppButton() {
       href="https://wa.me/5548998197925"
       target="_blank"
       rel="noopener noreferrer"
-      className="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-lg transform transition-transform duration-300 hover:scale-110"
+      className="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-3 rounded-full shadow-lg flex items-center justify-center transform transition-transform duration-300 hover:scale-110"
       aria-label="Fale conosco no WhatsApp"
     >
-      <WhatsAppIcon />
+      <MessageCircle className="h-8 w-8" />
     </Link>
   );
 }
