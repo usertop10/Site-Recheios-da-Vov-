@@ -4,18 +4,18 @@ import { BookOpen, Sparkles, Clock } from 'lucide-react';
 const benefits = [
   {
     icon: <BookOpen className="h-8 w-8 text-primary" />,
-    title: '50+ Practical Recipes',
-    description: 'More than 50 tested, economical, and practical recipes to delight your family and friends.'
+    title: '+50 Receitas Práticas',
+    description: 'Mais de 50 receitas testadas, econômicas e práticas para encantar sua família e amigos.'
   },
   {
     icon: <Clock className="h-8 w-8 text-primary" />,
-    title: 'Save Time & Energy',
-    description: 'Create delicious treats in minutes without turning on the stove. More time for you to enjoy!'
+    title: 'Economize Tempo e Gás',
+    description: 'Crie delícias em minutos sem acender o fogão. Mais tempo para você aproveitar!'
   },
   {
     icon: <Sparkles className="h-8 w-8 text-primary" />,
-    title: 'Unleash Your Creativity',
-    description: 'Explore unique flavor combinations and techniques that will make your desserts unforgettable.'
+    title: 'Solte Sua Criatividade',
+    description: 'Explore combinações de sabores e técnicas únicas que tornarão suas sobremesas inesquecíveis.'
   }
 ];
 
@@ -24,9 +24,9 @@ export default function Benefits() {
     <section id="benefits" className="py-12 sm:py-20 lg:py-24 bg-primary/10">
       <div className="container">
         <div className="text-center max-w-2xl mx-auto">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl font-headline">Why You'll Love This eBook</h2>
+          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl font-headline">Por que Você Vai Amar Este E-book</h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            We've packed everything you need to become a no-bake master into one beautiful digital book.
+            Reunimos tudo o que você precisa para se tornar um mestre em recheios sem fogão em um lindo livro digital.
           </p>
         </div>
         <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-3">

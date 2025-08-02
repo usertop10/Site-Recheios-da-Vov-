@@ -4,21 +4,21 @@ import { Star } from 'lucide-react';
 
 const testimonials = [
   {
-    name: 'Jessica M.',
+    name: 'Jéssica M.',
     avatar: 'JM',
-    text: "This recipe book is a game-changer! The fillings are so easy to make and absolutely delicious. My family can't get enough of the chocolate mousse filling.",
+    text: "Este livro de receitas mudou o jogo! Os recheios são muito fáceis de fazer e absolutamente deliciosos. Minha família não se cansa do recheio de mousse de chocolate.",
     rating: 5,
   },
   {
     name: 'David L.',
     avatar: 'DL',
-    text: "I was skeptical about 'no-bake' at first, but wow. The quality and flavor are top-notch. The recipes are clear, economical, and the results are consistently amazing.",
+    text: "Eu estava cético sobre 'sem fogão' no início, mas uau. A qualidade e o sabor são de primeira. As receitas são claras, econômicas e os resultados são consistentemente incríveis.",
     rating: 5,
   },
   {
     name: 'Amanda S.',
     avatar: 'AS',
-    text: "I bought this to save time, and it has delivered! The variety of recipes is incredible. It's my new secret weapon for potlucks and parties. Highly recommended!",
+    text: "Comprei para economizar tempo e valeu a pena! A variedade de receitas é incrível. É minha nova arma secreta para festas e encontros. Altamente recomendado!",
     rating: 5,
   }
 ];
@@ -28,9 +28,9 @@ export default function Testimonials() {
     <section id="testimonials" className="py-12 sm:py-20 lg:py-24">
       <div className="container">
         <div className="text-center max-w-2xl mx-auto">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl font-headline">Loved by Bakers Everywhere</h2>
+          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl font-headline">Amado por Confeiteiros de Todo o Brasil</h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Don't just take our word for it. Here's what people who've bought the book have to say.
+            Não acredite apenas na nossa palavra. Veja o que as pessoas que compraram o livro têm a dizer.
           </p>
         </div>
         <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-3">
@@ -46,7 +46,7 @@ export default function Testimonials() {
               </CardContent>
               <CardHeader className="flex-row items-center gap-4 pt-2">
                 <Avatar>
-                  <AvatarImage src="https://placehold.co/40x40.png" alt={testimonial.name} />
+                  <AvatarImage src={`https://placehold.co/40x40.png?text=${testimonial.avatar}`} alt={testimonial.name} />
                   <AvatarFallback>{testimonial.avatar}</AvatarFallback>
                 </Avatar>
                 <div>
