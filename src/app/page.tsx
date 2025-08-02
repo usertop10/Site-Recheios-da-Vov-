@@ -10,6 +10,8 @@ import Motives from '@/components/landing/motives';
 import Testimonials from '@/components/landing/testimonials';
 import VideoTestimonial from '@/components/landing/video-testimonial';
 import BeforeAfter from '@/components/landing/before-after';
+import Guarantee from '@/components/landing/guarantee';
+import FinalCTA from '@/components/landing/final-cta';
 
 export default function Home() {
   return (
@@ -25,6 +27,8 @@ export default function Home() {
         <Bonus />
         <BeforeAfter />
         <Testimonials />
+        <Guarantee />
+        <FinalCTA />
         <CTA />
       </main>
       <Footer />
