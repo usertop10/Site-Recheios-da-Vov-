@@ -43,7 +43,7 @@ export default function Motives() {
             Motivos para você adquirir os <span className="text-accent">Receitas Práticas</span>
           </h2>
         </div>
-        <div className="mt-12 grid grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
           {motives.map((motive, index) => (
             <Card key={index} className="bg-card shadow-lg border-l-4 border-accent">
               <CardHeader className="flex-row items-center gap-4 space-y-0">

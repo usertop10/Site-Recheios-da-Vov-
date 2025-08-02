@@ -38,7 +38,7 @@ export default function Bonus() {
             🎁 BÔNUS EXCLUSIVOS e gratuitos que recebe ao fazer a compra:
           </h2>
         </div>
-        <div className="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {bonusItems.map((item, index) => (
             <Card key={index} className="overflow-hidden shadow-lg bg-card border-none transform transition-transform duration-300 hover:scale-105 relative">
               <div className="absolute top-2 left-2 bg-[#36D25B] text-white text-xs font-bold uppercase px-2 py-1 rounded">
