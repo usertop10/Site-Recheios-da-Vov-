@@ -36,7 +36,7 @@ export default function ScarcityBanner() {
   const formatTime = (time: number) => time.toString().padStart(2, '0');
 
   return (
-    <div className="w-full bg-accent text-accent-foreground text-center py-6 px-4" style={{ paddingTop: 'env(safe-area-inset-top)' }}>
+    <div className="w-full bg-accent text-accent-foreground text-center px-4 flex items-center justify-center h-16" style={{ paddingTop: 'env(safe-area-inset-top)' }}>
       <p className="text-sm sm:text-base font-bold">
         {isTimeUp ? (
           'FINALIZE A COMPRA PARA GARANTIR O CUPOM'
