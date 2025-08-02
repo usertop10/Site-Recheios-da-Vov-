@@ -7,7 +7,7 @@ export default function ImageTestimonials() {
       <div className="container">
         <SectionTitle
           title="O QUE AS NOSSAS ALUNAS ESTÃO FALANDO SOBRE OS RECHEIOS SECRETOS:"
-          className="text-2xl !font-normal tracking-tight sm:text-3xl"
+          className="text-2xl tracking-tight sm:text-3xl"
         />
         <div className="mt-8 flex justify-center">
           <Image
@@ -15,7 +15,7 @@ export default function ImageTestimonials() {
             alt="Depoimentos reais de alunas sobre o curso Recheios Secretos"
             width={850}
             height={1200}
-            className="rounded-lg shadow-lg w-full max-w-sm h-auto"
+            className="rounded-lg shadow-lg w-full max-w-xs h-auto"
             data-ai-hint="testimonials collage"
           />
         </div>
