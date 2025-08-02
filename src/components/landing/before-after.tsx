@@ -37,7 +37,7 @@ export default function BeforeAfter() {
           <div className="bg-[#F9E7EA] p-6 sm:p-10 flex flex-col items-center text-center">
             <h3 className="text-2xl font-bold text-muted-foreground">ANTES</h3>
             <Image
-              src="https://placehold.co/400x400.png"
+              src="https://i.imgur.com/dTOWTR9.png"
               alt="Mulher antes do curso"
               width={150}
               height={150}
