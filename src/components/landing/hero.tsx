@@ -56,7 +56,9 @@ export default function Hero() {
         </div>
         
         <div className="mt-6 text-center">
-          <p className="font-semibold animate-pulse">{viewerCount} pessoas estão assistindo agora!</p>
+          <p className="font-semibold">
+            <span className="text-accent">{viewerCount}</span> pessoas estão assistindo agora!
+          </p>
         </div>
 
         <div className="mt-4">
