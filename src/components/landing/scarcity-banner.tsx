@@ -2,7 +2,7 @@
 import { useState, useEffect } from 'react';
 
 export default function ScarcityBanner() {
-  const [timeLeft, setTimeLeft] = useState({ hours: 5, minutes: 0, seconds: 0 });
+  const [timeLeft, setTimeLeft] = useState({ hours: 0, minutes: 5, seconds: 0 });
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -26,9 +26,9 @@ export default function ScarcityBanner() {
   const formatTime = (time: number) => time.toString().padStart(2, '0');
 
   return (
-    <div className="sticky top-0 z-50 w-full bg-accent text-accent-foreground text-center py-2 px-4">
+    <div className="sticky top-0 z-50 w-full bg-accent text-accent-foreground text-center py-3 px-4">
       <p className="text-sm sm:text-base font-bold">
-        CUPOM DE DESCONTO APLICADO — VÁLIDO ATÉ HOJE 01/08/2025 🔥 | OFERTA ACABA EM {formatTime(timeLeft.hours)}:{formatTime(timeLeft.minutes)}:{formatTime(timeLeft.seconds)}
+        CUPOM DE DESCONTO APLICADO — VÁLIDO ATÉ HOJE 01/08/2025 🔥 | OFERTA ACABA EM {timeLeft.hours > 0 && `${formatTime(timeLeft.hours)}:`}{formatTime(timeLeft.minutes)}:{formatTime(timeLeft.seconds)}
       </p>
     </div>
   );
