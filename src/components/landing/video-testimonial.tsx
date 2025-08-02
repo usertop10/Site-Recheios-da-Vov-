@@ -13,7 +13,7 @@ export default function VideoTestimonial() {
           <div className="mt-8 aspect-video w-full max-w-3xl mx-auto rounded-lg overflow-hidden shadow-lg">
             <iframe
               className="w-full h-full"
-              src="https://www.youtube.com/embed/rRqNoQ8dOwI"
+              src="https://www.youtube.com/embed/xVJ3unlES_c"
               title="YouTube video player"
               frameBorder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
