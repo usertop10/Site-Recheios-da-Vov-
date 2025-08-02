@@ -4,25 +4,25 @@ import Image from 'next/image';
 
 const bonusItems = [
   {
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://i.imgur.com/v09ZZue.png',
     hint: 'truffles jar',
     title: 'Docinhos que Derretem na Boca',
     description: 'Receita campeã de vendas no potinho',
   },
   {
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://i.imgur.com/NYPLBFw.jpeg',
     hint: 'iced cake',
     title: 'Bolos Gelados que Vendem Sozinhos',
     description: 'Simples de fazer, vendem o dia todo',
   },
   {
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://i.imgur.com/qiaMPKH.jpeg',
     hint: 'brigadeiro gourmet',
     title: 'Brigadeirão Gourmet',
     description: 'Receita rápida e com alta margem de lucro',
   },
   {
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://i.imgur.com/lsmMTMA.jpeg',
     hint: 'pricing table',
     title: 'Tabela de Precificação',
     description: 'Descubra exatamente quanto cobrar pra lucrar de verdade',
