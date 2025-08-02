@@ -45,7 +45,7 @@ export default function RootLayout({
         <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
       </head>
       <body className="font-body antialiased">
-        <header ref={headerRef} className="fixed top-0 z-50 w-full">
+        <header ref={headerRef} className="fixed top-0 z-50 w-full force-gpu-layer">
             {isMounted && <ScarcityBanner />}
         </header>
         <div style={{ paddingTop: `${headerHeight}px` }}>
