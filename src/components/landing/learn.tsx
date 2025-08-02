@@ -23,8 +23,8 @@ const learnItems = [
   },
   {
     image: 'https://placehold.co/600x400.png',
-    hint: 'fit cake',
-    title: '🍰 Recheios e Bolos Fit Sem Fogão',
+    hint: 'cake no-bake',
+    title: '🍰 Recheios e Bolos Sem Fogão',
     description: 'Versões saudáveis e criativas sem forno ou fogão, perfeitas para vender.',
   },
 ];
