@@ -5,7 +5,7 @@ export default function Guarantee() {
   return (
     <section className="bg-[#eafbe7] py-10 sm:py-16">
       <div className="container mx-auto max-w-4xl">
-        <div className="flex flex-wrap items-center justify-center gap-8 text-center sm:text-left">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-8 text-center sm:text-left">
           <Image
             src="https://imgur.com/GR1JbM0.png"
             alt="Selo de garantia 7 dias"
