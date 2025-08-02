@@ -11,7 +11,7 @@ export default function ImageTestimonials() {
         />
         <div className="mt-8 flex justify-center">
           <Image
-            src="https://i.imgur.com/k9s1e4s.jpeg"
+            src="https://storage.googleapis.com/aif-stg-prompt-gallery/prod/c3c9e6d1-419b-433a-8664-d4b998d361c4.png"
             alt="Depoimentos reais de alunas sobre o curso Recheios Secretos"
             width={850}
             height={1200}
