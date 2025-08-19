@@ -20,7 +20,7 @@ export default function SalesNotification() {
       setIsVisible(true);
       setTimeout(() => {
         setIsVisible(false);
-      }, 3000); // Fica visível por 3 segundos
+      }, 2000); // Fica visível por 2 segundos
     };
 
     const interval = setInterval(showNotification, 20000); // Mostra uma notificação a cada 20 segundos
