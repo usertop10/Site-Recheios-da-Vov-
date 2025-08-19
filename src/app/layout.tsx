@@ -5,7 +5,6 @@ import { Toaster } from "@/components/ui/toaster";
 import ScarcityBanner from '@/components/landing/scarcity-banner';
 import SalesNotification from '@/components/landing/sales-notification';
 import WhatsAppButton from '@/components/landing/whatsapp-button';
-import Script from 'next/script';
 
 export default function RootLayout({
   children,
@@ -36,7 +35,6 @@ export default function RootLayout({
         <SalesNotification />
         <WhatsAppButton />
         <Toaster />
-        <Script async src="https://www.tiktok.com/embed.js"></Script>
       </body>
     </html>
   );
