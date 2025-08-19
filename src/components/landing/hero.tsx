@@ -36,7 +36,7 @@ export default function Hero() {
           <div className="aspect-[9/16] rounded-lg overflow-hidden shadow-2xl mx-auto border-4 border-gray-800 bg-black">
             <iframe
               className="w-full h-full"
-              src="https://www.youtube.com/embed/5MPcd_loy7c"
+              src="https://www.youtube.com/embed/HbB-KJes9NM"
               title="YouTube video player"
               frameBorder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
