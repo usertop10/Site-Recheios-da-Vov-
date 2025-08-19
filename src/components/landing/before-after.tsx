@@ -1,4 +1,4 @@
-import { Card, CardContent } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
 import Image from 'next/image';
 import SectionTitle from './section-title';
 
@@ -76,10 +76,12 @@ export default function BeforeAfter() {
           </div>
         </div>
 
-        <div className="mt-10 text-center bg-green-500 text-white p-4 rounded-lg shadow-lg max-w-4xl mx-auto">
-          <p className="font-bold text-lg">
-            De insegura e sem rumo a empreendedora com renda própria
-          </p>
+        <div className="mt-12 text-center px-4 sm:px-0 flex justify-center">
+          <a href="https://pay.cakto.com.br/5yuat7h_513436" className="w-full max-w-md">
+            <Button size="lg" className="bg-[#00C851] text-white hover:bg-[#00C851]/90 text-sm sm:text-lg h-12 sm:h-14 px-4 sm:px-8 shadow-lg font-bold uppercase w-full">
+              QUERO MUDAR MINHA VIDA!
+            </Button>
+          </a>
         </div>
       </div>
     </section>
