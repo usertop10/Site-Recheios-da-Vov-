@@ -35,7 +35,7 @@ export default function CTA() {
                 <span className="text-muted-foreground">Acesso vitalício às atualizações</span>
               </li>
             </ul>
-            <a href="#" className="w-full">
+            <a href="https://pay.cakto.com.br/5yuat7h_513436" className="w-full">
               <Button size="lg" className="w-full bg-accent text-accent-foreground hover:bg-accent/90 text-lg h-14 shadow-lg animate-pulse">
                 QUERO RECEBER AGORA!
               </Button>

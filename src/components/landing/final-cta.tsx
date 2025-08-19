@@ -22,7 +22,7 @@ export default function FinalCTA() {
             <p className="text-sm text-gray-600">
               Pagamento único, acesso vitalício
             </p>
-            <a href="#checkout">
+            <a href="https://pay.cakto.com.br/5yuat7h_513436">
               <Button size="lg" className="mt-6 w-full bg-[#4CAF50] text-white hover:bg-[#4CAF50]/90 font-bold h-12">
                 QUERO APRENDER E LUCRAR COM DOCES SEM FOGO!
               </Button>

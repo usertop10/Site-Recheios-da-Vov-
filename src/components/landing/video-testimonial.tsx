@@ -21,7 +21,7 @@ export default function VideoTestimonial() {
             ></iframe>
           </div>
           <div className="mt-8 text-center">
-            <a href="#checkout">
+            <a href="https://pay.cakto.com.br/5yuat7h_513436">
               <Button size="lg" className="bg-[#00C851] text-white hover:bg-[#00C851]/90 text-lg h-14 px-8 shadow-lg font-bold uppercase">
                 JÁ VI COMO É FÁCIL, QUERO COMEÇAR
               </Button>

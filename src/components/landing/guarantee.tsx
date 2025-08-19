@@ -24,7 +24,7 @@ export default function Guarantee() {
             <p className="mt-2 font-semibold text-[#13b13b]">
               Zero risco para você experimentar!
             </p>
-            <a href="#checkout">
+            <a href="https://pay.cakto.com.br/5yuat7h_513436">
               <Button size="lg" className="mt-5 bg-[#4CAF50] text-white hover:bg-[#4CAF50]/90 font-bold h-12 px-6">
                 QUERO APROVEITAR A GARANTIA E COMEÇAR
               </Button>
