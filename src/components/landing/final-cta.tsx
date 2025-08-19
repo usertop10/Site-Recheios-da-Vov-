@@ -23,7 +23,7 @@ export default function FinalCTA() {
               Pagamento único, acesso vitalício
             </p>
             <a href="https://pay.cakto.com.br/5yuat7h_513436">
-              <Button size="lg" className="mt-6 w-full bg-[#4CAF50] text-white hover:bg-[#4CAF50]/90 font-bold h-12">
+              <Button size="lg" className="mt-6 w-full bg-[#4CAF50] text-white hover:bg-[#4CAF50]/90 font-bold h-12 text-base px-4 sm:text-lg sm:h-12">
                 QUERO APRENDER E LUCRAR COM DOCES SEM FOGO!
               </Button>
             </a>

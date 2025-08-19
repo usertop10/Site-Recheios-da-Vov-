@@ -26,9 +26,9 @@ export default function Benefits() {
             </div>
           ))}
         </div>
-        <div className="mt-12 text-center">
+        <div className="mt-12 text-center px-4 sm:px-0">
             <a href="https://pay.cakto.com.br/5yuat7h_513436">
-                <Button size="lg" className="bg-[#00C851] text-white hover:bg-[#00C851]/90 text-lg h-14 px-6 sm:px-8 shadow-lg font-bold uppercase w-full max-w-md">
+                <Button size="lg" className="bg-[#00C851] text-white hover:bg-[#00C851]/90 text-base sm:text-lg h-12 sm:h-14 px-4 sm:px-8 shadow-lg font-bold uppercase w-full max-w-md">
                     QUERO TER MINHA INDEPENDÊNCIA FINANCEIRA
                 </Button>
             </a>

@@ -36,7 +36,7 @@ export default function Hero() {
           <div className="aspect-[9/16] rounded-lg overflow-hidden shadow-2xl mx-auto border-4 border-gray-800 bg-black">
             <iframe
               className="w-full h-full"
-              src="https://www.youtube.com/embed/HbB-KJes9NM"
+              src="https://www.youtube.com/embed/HbB-KJes9NM?rel=0&showinfo=0&autoplay=1"
               title="YouTube video player"
               frameBorder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -51,9 +51,9 @@ export default function Hero() {
           </p>
         </div>
 
-        <div className="mt-4">
+        <div className="mt-4 px-4 sm:px-0">
           <a href="https://pay.cakto.com.br/5yuat7h_513436">
-            <Button size="lg" className="bg-[#00C851] text-white hover:bg-[#00C851]/90 text-lg h-14 px-6 sm:px-8 shadow-lg font-bold uppercase w-full max-w-md">
+            <Button size="lg" className="bg-[#00C851] text-white hover:bg-[#00C851]/90 text-base sm:text-lg h-12 sm:h-14 px-4 sm:px-8 shadow-lg font-bold uppercase w-full max-w-md">
               SIM! QUERO COMEÇAR AGORA POR APENAS R$10
             </Button>
           </a>
