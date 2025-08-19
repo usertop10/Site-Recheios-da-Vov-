@@ -24,8 +24,8 @@ export default function BeforeAfter() {
       <div className="container">
         <SectionTitle
           title={
-            <span className="bg-primary/80 px-8 py-2 rounded-md inline-block">
-              Veja como a vida de mulheres comuns mudou com o Receitas Práticas
+            <span className="bg-primary/80 px-8 py-2 rounded-md inline-block uppercase">
+              Veja como a vida de mulheres comuns mudou com o Recheios da vovó
             </span>
           }
           className="text-3xl tracking-tight sm:text-4xl font-bold"
