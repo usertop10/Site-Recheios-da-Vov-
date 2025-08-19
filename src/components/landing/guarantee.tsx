@@ -25,7 +25,7 @@ export default function Guarantee() {
               Zero risco para você experimentar!
             </p>
             <a href="https://pay.cakto.com.br/5yuat7h_513436">
-              <Button size="lg" className="mt-5 bg-[#4CAF50] text-white hover:bg-[#4CAF50]/90 font-bold h-12 px-4 text-base sm:text-lg sm:h-12 sm:px-6 w-full max-w-md">
+              <Button size="lg" className="mt-5 bg-[#4CAF50] text-white hover:bg-[#4CAF50]/90 font-bold h-12 px-4 text-sm sm:text-lg sm:h-12 sm:px-6 w-full max-w-md">
                 QUERO APROVEITAR A GARANTIA E COMEÇAR
               </Button>
             </a>
