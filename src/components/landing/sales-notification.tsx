@@ -20,7 +20,7 @@ export default function SalesNotification() {
       setIsVisible(true);
       setTimeout(() => {
         setIsVisible(false);
-      }, 5000); // Fica visível por 5 segundos
+      }, 3000); // Fica visível por 3 segundos
     };
 
     const interval = setInterval(showNotification, 20000); // Mostra uma notificação a cada 20 segundos
@@ -36,14 +36,14 @@ export default function SalesNotification() {
 
   return (
     <div
-      className={`fixed top-20 right-4 z-50 rounded-lg bg-card text-card-foreground shadow-lg p-2 sm:p-4 flex items-center gap-2 sm:gap-3 transition-transform duration-500 ${
+      className={`fixed top-20 right-4 z-50 rounded-lg bg-card text-card-foreground shadow-lg p-1 sm:p-2 flex items-center gap-2 sm:gap-3 transition-transform duration-500 ${
         isVisible ? 'translate-x-0' : 'translate-x-[calc(100%+2rem)]'
       }`}
     >
-      <CheckCircle className="h-5 w-5 sm:h-6 sm:w-6 text-green-500 flex-shrink-0" />
+      <CheckCircle className="h-4 w-4 sm:h-5 sm:w-5 text-green-500 flex-shrink-0" />
       <div>
         <p className="font-bold text-xs sm:text-sm">{notification.name}</p>
-        <p className="text-[11px] sm:text-xs text-muted-foreground">
+        <p className="text-[10px] sm:text-xs text-muted-foreground">
           De {notification.city} acabou de comprar!
         </p>
       </div>
