@@ -59,9 +59,9 @@ export default function Bonus() {
             </Card>
           ))}
         </div>
-        <div className="mt-12 text-center px-4 sm:px-0">
+        <div className="mt-12 text-center px-4 sm:px-0 flex justify-center">
             <a href="https://pay.cakto.com.br/5yuat7h_513436">
-                <Button size="lg" className="bg-[#36D25B] text-white hover:bg-[#36D25B]/90 text-sm sm:text-lg h-12 sm:h-14 px-4 sm:px-8 shadow-lg font-bold uppercase w-full max-w-md">
+                <Button size="lg" className="bg-[#36D25B] text-white hover:bg-[#36D25B]/90 text-xs sm:text-lg h-10 sm:h-14 px-4 sm:px-8 shadow-lg font-bold uppercase w-full max-w-md">
                     QUERO ESSES BÔNUS EXCLUSIVOS TAMBÉM
                 </Button>
             </a>
