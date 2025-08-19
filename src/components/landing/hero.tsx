@@ -33,15 +33,19 @@ export default function Hero() {
         </div>
 
         <div className="mt-2 sm:mt-4 relative max-w-sm mx-auto">
-          <div className="aspect-[9/16] rounded-lg overflow-hidden shadow-2xl mx-auto border-4 border-gray-800">
-            <iframe
-              src="https://www.youtube.com/embed/rRqNoQ8dOwI?loop=1&playlist=rRqNoQ8dOwI&controls=1"
-              className="w-full h-full object-cover"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              title="YouTube video player"
-              frameBorder="0"
-              allowFullScreen
-            ></iframe>
+          <div className="aspect-[9/16] rounded-lg overflow-hidden shadow-2xl mx-auto border-4 border-gray-800 bg-black">
+            <blockquote 
+              className="tiktok-embed" 
+              cite="https://www.tiktok.com/@confeiteira.lurdes/video/7540398190550387973" 
+              data-video-id="7540398190550387973" 
+              style={{maxWidth: '605px', minWidth: '325px', height: '100%', width: '100%'}}
+            > 
+              <section> 
+                <a target="_blank" title="@confeiteira.lurdes" href="https://www.tiktok.com/@confeiteira.lurdes?refer=embed">@confeiteira.lurdes</a> 
+                <p></p> 
+                <a target="_blank" title="♬ som original - confeiteira.lurdes" href="https://www.tiktok.com/music/som-original-7540398240455084805?refer=embed">♬ som original - confeiteira.lurdes</a> 
+              </section> 
+            </blockquote>
           </div>
         </div>
         
