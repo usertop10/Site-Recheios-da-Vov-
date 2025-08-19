@@ -18,7 +18,7 @@ export default function Hero() {
 
   return (
     <section className="py-12 sm:py-16 lg:py-20">
-      <div className="container text-center">
+      <div className="container text-center px-4 sm:px-6 lg:px-8">
         <h1 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl leading-tight max-w-4xl mx-auto" style={{ fontFamily: "Poppins, sans-serif" }}>
           Transforme <span style={{ color: '#FF007F' }}>Receitas Práticas</span> em até <span style={{ color: '#00C851' }}>R$3.735 por mês</span> — mesmo que você não tenha experiência ou nunca tenha cozinhado!
         </h1>
@@ -53,7 +53,7 @@ export default function Hero() {
 
         <div className="mt-4">
           <a href="https://pay.cakto.com.br/5yuat7h_513436">
-            <Button size="lg" className="bg-[#00C851] text-white hover:bg-[#00C851]/90 text-lg h-14 px-8 shadow-lg font-bold uppercase">
+            <Button size="lg" className="bg-[#00C851] text-white hover:bg-[#00C851]/90 text-lg h-14 px-6 sm:px-8 shadow-lg font-bold uppercase w-full max-w-md">
               SIM! QUERO COMEÇAR AGORA POR APENAS R$10
             </Button>
           </a>

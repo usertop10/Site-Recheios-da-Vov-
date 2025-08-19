@@ -32,7 +32,7 @@ const bonusItems = [
 export default function Bonus() {
   return (
     <section id="bonus" className="py-12 sm:py-20 lg:py-24 bg-gradient-to-r from-pink-500 to-purple-500">
-      <div className="container">
+      <div className="container px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold tracking-tight uppercase sm:text-4xl text-white" style={{ fontFamily: 'Poppins, sans-serif' }}>
             <span className="bg-black/20 px-4 py-2 rounded-md inline-block">🎁 ALGUNS DOS BÔNUS EXCLUSIVOS e gratuitos que recebe ao fazer a compra:</span>
@@ -61,7 +61,7 @@ export default function Bonus() {
         </div>
         <div className="mt-12 text-center">
             <a href="https://pay.cakto.com.br/5yuat7h_513436">
-                <Button size="lg" className="bg-[#36D25B] text-white hover:bg-[#36D25B]/90 text-lg h-14 px-8 shadow-lg font-bold uppercase">
+                <Button size="lg" className="bg-[#36D25B] text-white hover:bg-[#36D25B]/90 text-lg h-14 px-6 sm:px-8 shadow-lg font-bold uppercase w-full max-w-md">
                     QUERO ESSES BÔNUS EXCLUSIVOS TAMBÉM
                 </Button>
             </a>

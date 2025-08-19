@@ -4,7 +4,7 @@ import { Card, CardContent } from '@/components/ui/card';
 export default function FinalCTA() {
   return (
     <section className="bg-gradient-to-b from-[#ffeef8] to-[#fce5f3] py-12 sm:py-16 text-center">
-      <div className="container">
+      <div className="container px-4 sm:px-6 lg:px-8">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-800">
           O cupom aplicado só é válido{' '}
           <span className="bg-[#ffe564] px-2 py-1 rounded-md">HOJE!</span>

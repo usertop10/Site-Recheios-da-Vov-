@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 export default function Guarantee() {
   return (
     <section className="bg-[#eafbe7] py-10 sm:py-16">
-      <div className="container mx-auto max-w-4xl">
+      <div className="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col sm:flex-row items-center justify-center gap-8 text-center sm:text-left">
           <Image
             src="https://imgur.com/GR1JbM0.png"
@@ -25,7 +25,7 @@ export default function Guarantee() {
               Zero risco para você experimentar!
             </p>
             <a href="https://pay.cakto.com.br/5yuat7h_513436">
-              <Button size="lg" className="mt-5 bg-[#4CAF50] text-white hover:bg-[#4CAF50]/90 font-bold h-12 px-6">
+              <Button size="lg" className="mt-5 bg-[#4CAF50] text-white hover:bg-[#4CAF50]/90 font-bold h-12 px-6 w-full max-w-md">
                 QUERO APROVEITAR A GARANTIA E COMEÇAR
               </Button>
             </a>
