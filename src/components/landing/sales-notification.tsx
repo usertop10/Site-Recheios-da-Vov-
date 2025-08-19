@@ -36,14 +36,14 @@ export default function SalesNotification() {
 
   return (
     <div
-      className={`fixed top-20 right-4 z-50 rounded-lg bg-card text-card-foreground shadow-lg p-4 flex items-center gap-3 transition-transform duration-500 ${
+      className={`fixed top-20 right-4 z-50 rounded-lg bg-card text-card-foreground shadow-lg p-2 sm:p-4 flex items-center gap-2 sm:gap-3 transition-transform duration-500 ${
         isVisible ? 'translate-x-0' : 'translate-x-[calc(100%+2rem)]'
       }`}
     >
-      <CheckCircle className="h-6 w-6 text-green-500" />
+      <CheckCircle className="h-5 w-5 sm:h-6 sm:w-6 text-green-500 flex-shrink-0" />
       <div>
-        <p className="font-bold text-sm">{notification.name}</p>
-        <p className="text-xs text-muted-foreground">
+        <p className="font-bold text-xs sm:text-sm">{notification.name}</p>
+        <p className="text-[11px] sm:text-xs text-muted-foreground">
           De {notification.city} acabou de comprar!
         </p>
       </div>

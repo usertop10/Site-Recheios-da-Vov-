@@ -35,7 +35,7 @@ export default function Learn() {
       <div className="container px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl" style={{ fontFamily: 'Poppins, sans-serif' }}>
-            <span className="bg-primary/80 px-4 py-2 rounded-md">O QUE VOCÊ VAI APRENDER</span>
+            <span className="bg-primary/80 px-4 py-2 rounded-md inline">O QUE VOCÊ VAI APRENDER</span>
           </h2>
         </div>
         <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 max-w-sm mx-auto sm:max-w-6xl">
@@ -58,7 +58,7 @@ export default function Learn() {
         </div>
         <div className="mt-12 text-center px-4 sm:px-0">
             <a href="https://pay.cakto.com.br/5yuat7h_513436">
-                <Button size="lg" className="bg-[#00C851] text-white hover:bg-[#00C851]/90 text-sm sm:text-lg h-12 sm:h-14 px-4 sm:px-8 shadow-lg font-bold uppercase w-full max-w-md">
+                <Button size="lg" className="bg-[#00C851] text-white hover:bg-[#00C851]/90 text-xs sm:text-lg h-10 sm:h-14 px-4 shadow-lg font-bold uppercase w-full max-w-md">
                     QUERO APRENDER ESSAS RECEITAS AGORA
                 </Button>
             </a>
